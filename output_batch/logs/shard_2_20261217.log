@@ -1,0 +1,29 @@
+batch 1/18 ok  anchor_mean=9.3  ['YOLK', 'mini ミニ oriental speedbar', 'BHC Chicken', 'Jiang Fish Ball']
+batch 2/18 ok  anchor_mean=36.8  ['1:2 Coffee', 'GINGER FARM kitchen', 'SEE FAH', 'Have A Zeed']
+batch 3/18 ok  anchor_mean=31.4  ['Yi Ja Suki Mala', 'ZUS Coffee', 'เคนชิน อิซากายะ', "Berlin's Doner Kebab"]
+batch 4/18 ok  anchor_mean=16.5  ['Solsot', 'Au Bon Pain', 'Mama Pook noodles ก๋วยเตี๋ยวคอหมูย่าง 泰式正宗妈妈面馆', 'Zen Japanese Restaurant']
+batch 5/18 ok  anchor_mean=15.3  ['Jian cha Tea 见茶山', 'สมบูรณ์โภชนา', 'Raja Bamee Giew', 'Pepper Lunch']
+batch 6/18 ok  anchor_mean=31.5  ['Tenjo Sushi & Yakiniku Buffet', 'Kumpoon', 'Din Tai Fung', 'One to Two Coffee Company']
+batch 7/18 ok  anchor_mean=35.5  ['MAiSEN', 'Coffee Beans By Dao', 'Fam Time Steak and Pasta', 'Mos Burger']
+batch 8/18 ok  anchor_mean=25.0  ['ทงคัตสึ วาโก', 'ก๋วยเตี๋ยวเรือพระนคร', 'กันเอง Ye Lai Xiang 夜来香', 'โกอ่างข้าวมันไก่ประตูน้ำ']
+batch 9/18 ok  anchor_mean=8.6  ['ทองสมิทธ์', 'OMD by Teppen', 'Sukishi', 'ลิ้มเหล่าโหงว']
+batch 10/18 ok  anchor_mean=25.2  ['Neo Suki', 'Mozza', 'Chao Doi Coffee', 'Hasul']
+batch 11/18 ok  anchor_mean=5.9  ['Roots', 'เฟยเฟย หม่าล่าทัง', 'โจ๊กหมูทอง', 'Bianca Italian Restaurant']
+batch 12/18 ok  anchor_mean=34.8  ['Thank you Cup', 'Dough Bros. Pizza & Doughnuts', 'A KEEN HOUSE', 'เพลินพุง Joyful food, Noodles and more']
+  retry 1/8 in 60s: The request failed: Google returned a response with code 429
+batch 13/18 ok  anchor_mean=24.2  ['Took Lae Dee', 'Jok Bangkok', 'ทวีโชคหมูกะทะ', 'Soho Pizza']
+  retry 1/8 in 60s: The request failed: Google returned a response with code 400
+  retry 2/8 in 120s: The request failed: Google returned a response with code 400
+  retry 3/8 in 240s: The request failed: Google returned a response with code 400
+  retry 4/8 in 480s: The request failed: Google returned a response with code 400
+  retry 5/8 in 600s: The request failed: Google returned a response with code 400
+  retry 6/8 in 600s: The request failed: Google returned a response with code 400
+  retry 7/8 in 600s: The request failed: Google returned a response with code 400
+  retry 8/8 in 600s: The request failed: Google returned a response with code 400
+Traceback (most recent call last):
+  File "/home/runner/work/HPS_GGT/HPS_GGT/fetch_trends.py", line 59, in <module>
+    ts, rg = pull(kw)
+             ^^^^^^^^
+  File "/home/runner/work/HPS_GGT/HPS_GGT/fetch_trends.py", line 53, in pull
+    raise RuntimeError(f"gave up on batch {kw}")
+RuntimeError: gave up on batch ['MUMS Swedish Candy', 'Tim Hortons', 'Gai Yang Wichian Buri', 'ก๋วยจั๊บนายเล็กเยาวราช-', 'Café Amazon']
