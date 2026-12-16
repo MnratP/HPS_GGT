@@ -1,12 +1,16 @@
-name: Google Trends Food Brands (10x Parallel)
+name: Google Trends Food Brands (20x Parallel)
 
 on:
   workflow_dispatch:
   schedule:
-    # 19:00 UTC = 02:00 น. (เวลาไทย) - รันดึงใหม่ทั้งหมดทุกวัน
-    - cron: "0 19 * * *"
-    # 22:00 UTC = 05:00 น. (เวลาไทย) - รอบเก็บตกส่วนที่ค้างทุกวัน
-    - cron: "0 22 * * *"
+    - cron: "0 19 * * *"   # 02:00 น. (เริ่มดึงใหม่ทั้งหมด)
+    - cron: "30 20 * * *"  # 03:30 น. (เก็บตกรอบ 1)
+    - cron: "0 22 * * *"   # 05:00 น. (เก็บตกรอบ 2)
+    - cron: "30 23 * * *"  # 06:30 น. (เก็บตกรอบ 3 - จบก่อน 08:00 น.)
+
+concurrency:
+  group: google-trends-daily
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -18,7 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
 
     steps:
       - name: Checkout repository
@@ -46,7 +50,7 @@ jobs:
           import pandas as pd
           df = pd.read_csv("brands_ge200.csv")
           total = int((df["search_term"].str.lower() != "café amazon").sum())
-          n, s = 10, ${{ matrix.shard }} - 1
+          n, s = 20, ${{ matrix.shard }} - 1
           base, rem = divmod(total, n)
           print(s * base + min(s, rem), base + (1 if s < rem else 0))
           ')
@@ -158,7 +162,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add out/
           if ! git diff --cached --quiet; then
-            git commit -m "Update Google Trends output (10-shard merge) [skip ci]"
+            git commit -m "Update Google Trends output (20-shard merge) [skip ci]"
             git push
           else
             echo "No changes to commit."
