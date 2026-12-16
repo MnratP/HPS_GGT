@@ -1,9 +1,9 @@
-name: Google Trends Food Brands (20x Parallel)
+name: Google Trends Food Brands
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 19 * * *"   # 02:00 น. (เริ่มดึงใหม่ทั้งหมด)
+    - cron: "0 19 * * *"   # 02:00 น. (เริ่มรอบวันใหม่)
     - cron: "30 20 * * *"  # 03:30 น. (เก็บตกรอบ 1)
     - cron: "0 22 * * *"   # 05:00 น. (เก็บตกรอบ 2)
     - cron: "30 23 * * *"  # 06:30 น. (เก็บตกรอบ 3 - จบก่อน 08:00 น.)
@@ -16,7 +16,22 @@ permissions:
   contents: write
 
 jobs:
+  init:
+    name: เตรียมรหัสรอบการรัน (Init)
+    runs-on: ubuntu-latest
+    outputs:
+      run_date: ${{ steps.set_date.outputs.run_date }}
+    steps:
+      - name: Set Thailand run date (YYYYMMDD)
+        id: set_date
+        run: |
+          RUN_DATE=$(TZ=Asia/Bangkok date +%Y%m%d)
+          echo "run_date=$RUN_DATE" >> "$GITHUB_OUTPUT"
+          echo "### รอบการรันวันที่ \`$RUN_DATE\` (เวลาไทย UTC+7)" >> "$GITHUB_STEP_SUMMARY"
+
   fetch:
+    name: ดึงข้อมูลเครื่องที่ ${{ matrix.shard }} / 20
+    needs: init
     runs-on: ubuntu-latest
     timeout-minutes: 90
     strategy:
@@ -39,30 +54,63 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Fetch shard ${{ matrix.shard }}
+        id: run_fetch
         continue-on-error: true
         run: |
-          mkdir -p out_shard_${{ matrix.shard }}
-          if [ "${{ github.event.schedule }}" != "0 19 * * *" ] && [ -d out/shards/${{ matrix.shard }} ]; then
-            cp -r out/shards/${{ matrix.shard }}/* out_shard_${{ matrix.shard }}/ || true
+          set -o pipefail
+          RUN_DATE="${{ needs.init.outputs.run_date }}"
+          SHARD="${{ matrix.shard }}"
+          OUT_DIR="out_shard_${SHARD}"
+          LOG_FILE="shard_${SHARD}_${RUN_DATE}.log"
+          mkdir -p "$OUT_DIR"
+
+          # ถ้ามี checkpoint ของวันนี้ค้างอยู่ ให้ก๊อปมาทำต่อ (Resume)
+          CKPT_DIR="output_batch/checkpoints_${RUN_DATE}/shard_${SHARD}"
+          if [ -d "$CKPT_DIR" ]; then
+            cp -r "$CKPT_DIR"/* "$OUT_DIR"/ || true
           fi
 
-          read OFFSET LIMIT < <(python3 -c '
-          import pandas as pd
+          read OFFSET LIMIT TOTAL_BATCHES < <(python3 -c '
+          import math, pandas as pd
           df = pd.read_csv("brands_ge200.csv")
           total = int((df["search_term"].str.lower() != "café amazon").sum())
           n, s = 20, ${{ matrix.shard }} - 1
           base, rem = divmod(total, n)
-          print(s * base + min(s, rem), base + (1 if s < rem else 0))
+          offset = s * base + min(s, rem)
+          limit = base + (1 if s < rem else 0)
+          batches = math.ceil(limit / 4)
+          print(offset, limit, batches)
           ')
 
-          python3 fetch_trends.py \
+          STATUS="สำเร็จครบ"
+          python3 -u fetch_trends.py \
             --brands brands_ge200.csv \
             --anchor "Café Amazon" \
-            --out out_shard_${{ matrix.shard }} \
+            --out "$OUT_DIR" \
             --offset "$OFFSET" \
-            --limit "$LIMIT"
+            --limit "$LIMIT" 2>&1 | tee "$OUT_DIR/$LOG_FILE" || STATUS="หยุดกลางคัน (ค้าง/429)"
 
-      - name: Upload shard output
+          DONE_CNT=0
+          if [ -f "$OUT_DIR/done_batches.txt" ]; then
+            DONE_CNT=$(wc -l < "$OUT_DIR/done_batches.txt" | tr -d ' ')
+          fi
+
+          {
+            echo "### เครื่องย่อยที่ ${SHARD}/20 (รอบ \`${RUN_DATE}\`)"
+            echo "- **รับผิดชอบรอบนี้:** \`${LIMIT}\` แบรนด์ (\`${TOTAL_BATCHES}\` batches, offset \`${OFFSET}\`)"
+            echo "- **ดึงสำเร็จแล้ว:** \`${DONE_CNT} / ${TOTAL_BATCHES}\` batches"
+            echo "- **สถานะ:** ${STATUS}"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          echo "status=$STATUS" >> "$GITHUB_OUTPUT"
+          echo "done=$DONE_CNT" >> "$GITHUB_OUTPUT"
+          echo "total=$TOTAL_BATCHES" >> "$GITHUB_OUTPUT"
+
+          if [ "$STATUS" != "สำเร็จครบ" ]; then
+            exit 1
+          fi
+
+      - name: Upload shard output & log
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -71,8 +119,9 @@ jobs:
           path: out_shard_${{ matrix.shard }}/
           if-no-files-found: ignore
 
-  merge-and-build:
-    needs: fetch
+  merge:
+    name: รวมผลทุกเครื่องและสร้างไฟล์ CSV
+    needs: [init, fetch]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -97,49 +146,81 @@ jobs:
           pattern: shard-*
           path: downloaded_shards
 
-      - name: Merge shards and build Power BI summary
+      - name: Merge shards, save logs & build summary CSVs
         run: |
+          RUN_DATE="${{ needs.init.outputs.run_date }}"
           python3 -c '
-          import os, glob, shutil
+          import os, glob, shutil, math
           import pandas as pd
 
-          os.makedirs("out/shards", exist_ok=True)
+          run_date = "${{ needs.init.outputs.run_date }}"
+          ckpt_root = f"output_batch/checkpoints_{run_date}"
+          log_root = "output_batch/logs"
+          os.makedirs(ckpt_root, exist_ok=True)
+          os.makedirs(log_root, exist_ok=True)
+
+          df_brands = pd.read_csv("brands_ge200.csv")
+          total_brands = int((df_brands["search_term"].str.lower() != "café amazon").sum())
+          base, rem = divmod(total_brands, 20)
+
           ts_list, rg_list = [], []
           anchor_ts_kept, anchor_rg_kept = False, False
+          summary_rows = []
 
-          for shard_dir in sorted(glob.glob("downloaded_shards/shard-*"), key=lambda p: int(p.split("-")[-1])):
-              sid = shard_dir.split("-")[-1]
-              dest = f"out/shards/{sid}"
-              os.makedirs(dest, exist_ok=True)
-              for f in os.listdir(shard_dir):
-                  shutil.copy2(os.path.join(shard_dir, f), os.path.join(dest, f))
+          for sid_num in range(1, 21):
+              shard_dir = f"downloaded_shards/shard-{sid_num}"
+              limit = base + (1 if (sid_num - 1) < rem else 0)
+              expected_batches = math.ceil(limit / 4)
+              done_cnt = 0
 
-              ts_p = os.path.join(shard_dir, "timeseries_weekly.csv")
-              rg_p = os.path.join(shard_dir, "region.csv")
+              if os.path.isdir(shard_dir):
+                  dest = f"{ckpt_root}/shard_{sid_num}"
+                  os.makedirs(dest, exist_ok=True)
+                  for f in os.listdir(shard_dir):
+                      src_f = os.path.join(shard_dir, f)
+                      if f.endswith(".log"):
+                          shutil.copy2(src_f, os.path.join(log_root, f))
+                      else:
+                          shutil.copy2(src_f, os.path.join(dest, f))
 
-              if os.path.exists(ts_p):
-                  df_ts = pd.read_csv(ts_p)
-                  if anchor_ts_kept:
-                      df_ts = df_ts[df_ts["clean_brand"] != "Café Amazon"]
-                  elif (df_ts["clean_brand"] == "Café Amazon").any():
-                      anchor_ts_kept = True
-                  ts_list.append(df_ts)
+                  done_p = os.path.join(shard_dir, "done_batches.txt")
+                  if os.path.exists(done_p):
+                      with open(done_p) as dfp:
+                          done_cnt = len([x for x in dfp.read().split() if x.strip()])
 
-              if os.path.exists(rg_p):
-                  df_rg = pd.read_csv(rg_p)
-                  if anchor_rg_kept:
-                      df_rg = df_rg[df_rg["clean_brand"] != "Café Amazon"]
-                  elif (df_rg["clean_brand"] == "Café Amazon").any():
-                      anchor_rg_kept = True
-                  rg_list.append(df_rg)
+                  ts_p = os.path.join(shard_dir, "timeseries_weekly.csv")
+                  rg_p = os.path.join(shard_dir, "region.csv")
+                  if os.path.exists(ts_p):
+                      df_ts = pd.read_csv(ts_p)
+                      if anchor_ts_kept:
+                          df_ts = df_ts[df_ts["clean_brand"] != "Café Amazon"]
+                      elif (df_ts["clean_brand"] == "Café Amazon").any():
+                          anchor_ts_kept = True
+                      ts_list.append(df_ts)
+
+                  if os.path.exists(rg_p):
+                      df_rg = pd.read_csv(rg_p)
+                      if anchor_rg_kept:
+                          df_rg = df_rg[df_rg["clean_brand"] != "Café Amazon"]
+                      elif (df_rg["clean_brand"] == "Café Amazon").any():
+                          anchor_rg_kept = True
+                      rg_list.append(df_rg)
+
+              state = "✅ เสร็จครบ" if done_cnt >= expected_batches else f"⚠️ ค้าง ({done_cnt}/{expected_batches})"
+              summary_rows.append(f"| เครื่อง {sid_num}/20 | {limit} | {done_cnt}/{expected_batches} | {state} |")
 
           if ts_list and rg_list:
-              pd.concat(ts_list, ignore_index=True).to_csv("out/timeseries_weekly.csv", index=False, encoding="utf-8-sig")
-              pd.concat(rg_list, ignore_index=True).to_csv("out/region.csv", index=False, encoding="utf-8-sig")
+              pd.concat(ts_list, ignore_index=True).to_csv("output_batch/timeseries_weekly.csv", index=False, encoding="utf-8-sig")
+              pd.concat(rg_list, ignore_index=True).to_csv("output_batch/region.csv", index=False, encoding="utf-8-sig")
+
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as sf:
+              sf.write(f"### สรุปผลการรันทั้งหมด (รอบ \`{run_date}\`)\n\n")
+              sf.write("| เครื่อง | แบรนด์ | Batches | สถานะ |\n|---|---:|---:|---|\n")
+              sf.write("\n".join(summary_rows) + "\n")
           '
 
-          if [ -f out/timeseries_weekly.csv ] && [ -f out/region.csv ]; then
-            python3 build_summary.py out
+          if [ -f output_batch/timeseries_weekly.csv ] && [ -f output_batch/region.csv ]; then
+            python3 build_summary.py output_batch 2>&1 | tee "output_batch/logs/build_summary_${RUN_DATE}.log"
           else
             echo "No fetched data found; skipping build_summary.py"
           fi
@@ -148,21 +229,22 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: google-trends-final
+          name: google-trends-output-batch
           retention-days: 14
           path: |
-            out/brand_period_growth.csv
-            out/brand_region.csv
+            output_batch/brand_period_growth.csv
+            output_batch/brand_region.csv
           if-no-files-found: ignore
 
-      - name: Commit and push merged results
+      - name: Commit and push output_batch
         if: always()
         run: |
+          RUN_DATE="${{ needs.init.outputs.run_date }}"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add out/
+          git add output_batch/
           if ! git diff --cached --quiet; then
-            git commit -m "Update Google Trends output (20-shard merge) [skip ci]"
+            git commit -m "chore(trends): update output_batch (${RUN_DATE}) [skip ci]"
             git push
           else
             echo "No changes to commit."
