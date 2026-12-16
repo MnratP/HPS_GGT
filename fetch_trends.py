@@ -11,7 +11,7 @@ from pytrends.request import TrendReq
 
 TIMEFRAME, GEO, BATCH = "today 5-y", "TH", 4
 SLEEP = (10, 20)          # seconds between batches
-MAX_RETRY = 5
+MAX_RETRY = 8
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--brands", required=True)
@@ -47,7 +47,7 @@ def pull(kw):
             rg = pt.interest_by_region(resolution="REGION", inc_low_vol=True, inc_geo_code=True)
             return ts, rg
         except Exception as e:                      # typically HTTP 429
-            wait = 60 * 2 ** n
+            wait = min(600, 60 * 2 ** n)
             print(f"  retry {n+1}/{MAX_RETRY} in {wait}s: {e}")
             time.sleep(wait)
     raise RuntimeError(f"gave up on batch {kw}")
