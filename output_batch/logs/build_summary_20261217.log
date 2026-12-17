@@ -1,1 +1,2 @@
-wrote brand_period_growth.csv, brand_region.csv
+brands: 1373  status: {'ok': 725, 'no_data': 644, 'all_zero': 4}
+wrote brand_period_growth.csv, brand_trend_status.csv, brand_region.csv
