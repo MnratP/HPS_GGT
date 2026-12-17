@@ -62,6 +62,7 @@ jobs:
           SHARD="${{ matrix.shard }}"
           OUT_DIR="out_shard_${SHARD}"
           LOG_FILE="shard_${SHARD}_${RUN_DATE}.log"
+          SHARD_CSV="brands_shard_${SHARD}.csv"
           mkdir -p "$OUT_DIR"
 
           # ถ้ามี checkpoint ของวันนี้ค้างอยู่ ให้ก๊อปมาทำต่อ (Resume)
@@ -70,41 +71,37 @@ jobs:
             cp -r "$CKPT_DIR"/* "$OUT_DIR"/ || true
           fi
 
-          read OFFSET LIMIT TOTAL_BATCHES < <(python3 -c '
-          import math, pandas as pd
-          df = pd.read_csv("brands_ge200.csv")
-          total = int((df["search_term"].str.lower() != "café amazon").sum())
+          # หั่น brands_ge200.csv เฉพาะส่วนของเครื่องนี้
+          LIMIT=$(python3 -c '
+          import pandas as pd
+          df = pd.read_csv("brands_ge200.csv").drop_duplicates("search_term")
           n, s = 20, ${{ matrix.shard }} - 1
-          base, rem = divmod(total, n)
+          base, rem = divmod(len(df), n)
           offset = s * base + min(s, rem)
           limit = base + (1 if s < rem else 0)
-          batches = math.ceil(limit / 4)
-          print(offset, limit, batches)
+          df.iloc[offset:offset + limit].to_csv("'"$SHARD_CSV"'", index=False, encoding="utf-8-sig")
+          print(limit)
           ')
 
           STATUS="สำเร็จครบ"
           python3 -u fetch_trends.py \
-            --brands brands_ge200.csv \
-            --anchor "Café Amazon" \
-            --out "$OUT_DIR" \
-            --offset "$OFFSET" \
-            --limit "$LIMIT" 2>&1 | tee "$OUT_DIR/$LOG_FILE" || STATUS="หยุดกลางคัน (ค้าง/429)"
+            --brands "$SHARD_CSV" \
+            --out "$OUT_DIR" 2>&1 | tee "$OUT_DIR/$LOG_FILE" || STATUS="หยุดกลางคัน (ค้าง/429)"
 
           DONE_CNT=0
-          if [ -f "$OUT_DIR/done_batches.txt" ]; then
-            DONE_CNT=$(wc -l < "$OUT_DIR/done_batches.txt" | tr -d ' ')
+          if [ -f "$OUT_DIR/brand_status.csv" ]; then
+            LINES=$(wc -l < "$OUT_DIR/brand_status.csv" | tr -d ' ')
+            if [ "$LINES" -gt 1 ]; then
+              DONE_CNT=$((LINES - 1))
+            fi
           fi
 
           {
             echo "### เครื่องย่อยที่ ${SHARD}/20 (รอบ \`${RUN_DATE}\`)"
-            echo "- **รับผิดชอบรอบนี้:** \`${LIMIT}\` แบรนด์ (\`${TOTAL_BATCHES}\` batches, offset \`${OFFSET}\`)"
-            echo "- **ดึงสำเร็จแล้ว:** \`${DONE_CNT} / ${TOTAL_BATCHES}\` batches"
+            echo "- **รับผิดชอบรอบนี้:** \`${LIMIT}\` แบรนด์"
+            echo "- **ดึงสำเร็จแล้ว:** \`${DONE_CNT} / ${LIMIT}\` แบรนด์"
             echo "- **สถานะ:** ${STATUS}"
           } >> "$GITHUB_STEP_SUMMARY"
-
-          echo "status=$STATUS" >> "$GITHUB_OUTPUT"
-          echo "done=$DONE_CNT" >> "$GITHUB_OUTPUT"
-          echo "total=$TOTAL_BATCHES" >> "$GITHUB_OUTPUT"
 
           if [ "$STATUS" != "สำเร็จครบ" ]; then
             exit 1
@@ -150,7 +147,7 @@ jobs:
         run: |
           RUN_DATE="${{ needs.init.outputs.run_date }}"
           python3 -c '
-          import os, glob, shutil, math
+          import os, shutil
           import pandas as pd
 
           run_date = "${{ needs.init.outputs.run_date }}"
@@ -159,18 +156,15 @@ jobs:
           os.makedirs(ckpt_root, exist_ok=True)
           os.makedirs(log_root, exist_ok=True)
 
-          df_brands = pd.read_csv("brands_ge200.csv")
-          total_brands = int((df_brands["search_term"].str.lower() != "café amazon").sum())
-          base, rem = divmod(total_brands, 20)
+          df_brands = pd.read_csv("brands_ge200.csv").drop_duplicates("search_term")
+          base, rem = divmod(len(df_brands), 20)
 
-          ts_list, rg_list = [], []
-          anchor_ts_kept, anchor_rg_kept = False, False
+          ts_list, rg_list, st_list = [], [], []
           summary_rows = []
 
           for sid_num in range(1, 21):
               shard_dir = f"downloaded_shards/shard-{sid_num}"
               limit = base + (1 if (sid_num - 1) < rem else 0)
-              expected_batches = math.ceil(limit / 4)
               done_cnt = 0
 
               if os.path.isdir(shard_dir):
@@ -183,46 +177,39 @@ jobs:
                       else:
                           shutil.copy2(src_f, os.path.join(dest, f))
 
-                  done_p = os.path.join(shard_dir, "done_batches.txt")
-                  if os.path.exists(done_p):
-                      with open(done_p) as dfp:
-                          done_cnt = len([x for x in dfp.read().split() if x.strip()])
-
+                  st_p = os.path.join(shard_dir, "brand_status.csv")
                   ts_p = os.path.join(shard_dir, "timeseries_weekly.csv")
                   rg_p = os.path.join(shard_dir, "region.csv")
+
+                  if os.path.exists(st_p):
+                      df_st = pd.read_csv(st_p)
+                      done_cnt = len(df_st)
+                      st_list.append(df_st)
                   if os.path.exists(ts_p):
-                      df_ts = pd.read_csv(ts_p)
-                      if anchor_ts_kept:
-                          df_ts = df_ts[df_ts["clean_brand"] != "Café Amazon"]
-                      elif (df_ts["clean_brand"] == "Café Amazon").any():
-                          anchor_ts_kept = True
-                      ts_list.append(df_ts)
-
+                      ts_list.append(pd.read_csv(ts_p))
                   if os.path.exists(rg_p):
-                      df_rg = pd.read_csv(rg_p)
-                      if anchor_rg_kept:
-                          df_rg = df_rg[df_rg["clean_brand"] != "Café Amazon"]
-                      elif (df_rg["clean_brand"] == "Café Amazon").any():
-                          anchor_rg_kept = True
-                      rg_list.append(df_rg)
+                      rg_list.append(pd.read_csv(rg_p))
 
-              state = "✅ เสร็จครบ" if done_cnt >= expected_batches else f"⚠️ ค้าง ({done_cnt}/{expected_batches})"
-              summary_rows.append(f"| เครื่อง {sid_num}/20 | {limit} | {done_cnt}/{expected_batches} | {state} |")
+              state = "✅ เสร็จครบ" if done_cnt >= limit else f"⚠️ ค้าง ({done_cnt}/{limit})"
+              summary_rows.append(f"| เครื่อง {sid_num}/20 | {limit} | {done_cnt}/{limit} | {state} |")
 
-          if ts_list and rg_list:
+          if st_list:
+              pd.concat(st_list, ignore_index=True).drop_duplicates("search_term").to_csv("output_batch/brand_status.csv", index=False, encoding="utf-8-sig")
+          if ts_list:
               pd.concat(ts_list, ignore_index=True).to_csv("output_batch/timeseries_weekly.csv", index=False, encoding="utf-8-sig")
+          if rg_list:
               pd.concat(rg_list, ignore_index=True).to_csv("output_batch/region.csv", index=False, encoding="utf-8-sig")
 
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as sf:
               sf.write(f"### สรุปผลการรันทั้งหมด (รอบ \`{run_date}\`)\n\n")
-              sf.write("| เครื่อง | แบรนด์ | Batches | สถานะ |\n|---|---:|---:|---|\n")
+              sf.write("| เครื่อง | แบรนด์ | ดึงแล้ว | สถานะ |\n|---|---:|---:|---|\n")
               sf.write("\n".join(summary_rows) + "\n")
           '
 
-          if [ -f output_batch/timeseries_weekly.csv ] && [ -f output_batch/region.csv ]; then
-            python3 build_summary.py output_batch 2>&1 | tee "output_batch/logs/build_summary_${RUN_DATE}.log"
+          if [ -f output_batch/timeseries_weekly.csv ] && [ -f output_batch/region.csv ] && [ -f output_batch/brand_status.csv ]; then
+            python3 build_summary.py output_batch dim_province.csv 2>&1 | tee "output_batch/logs/build_summary_${RUN_DATE}.log"
           else
-            echo "No fetched data found; skipping build_summary.py"
+            echo "Missing required CSVs; skipping build_summary.py"
           fi
 
       - name: Upload final Power BI CSVs
@@ -233,6 +220,7 @@ jobs:
           retention-days: 14
           path: |
             output_batch/brand_period_growth.csv
+            output_batch/brand_trend_status.csv
             output_batch/brand_region.csv
           if-no-files-found: ignore
 
