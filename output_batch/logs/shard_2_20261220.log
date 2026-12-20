@@ -1,7 +1,7 @@
 70 brands, 56 done, 14 to pull
   retry 1/8 in 60s: The request failed: Google returned a response with code 400
   retry 2/8 in 120s: The request failed: Google returned a response with code 400
-  retry 3/8 in 240s: The request failed: Google returned a response with code 429
+  retry 3/8 in 240s: The request failed: Google returned a response with code 400
   retry 4/8 in 480s: The request failed: Google returned a response with code 400
   retry 5/8 in 600s: The request failed: Google returned a response with code 400
   retry 6/8 in 600s: The request failed: Google returned a response with code 400
