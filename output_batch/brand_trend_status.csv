@@ -38,16 +38,16 @@ Coco Ichibanya,Coco Ichibanya,ok,100,True
 Subway (ซับเวย์),Subway,ok,100,True
 The Coffee Club,The Coffee Club,ok,100,True
 On the Table,On the Table,ok,100,True
-Yakiniku Like,Yakiniku Like,ok,100,True
-Hitori Shabu,Hitori Shabu,ok,100,True
+Yakiniku Like,Yakiniku Like,ok,85,True
+Hitori Shabu,Hitori Shabu,ok,85,True
 Steak Lung Nuad (สเต็กลุงหนวด),Steak Lung Nuad,no_data,0,False
 Savory Malatang小食记,Savory Malatang小食记,no_data,0,False
 Guss Damn Good,Guss Damn Good,ok,100,True
 Huasenghong Dim Sum (ฮั่วเซ่งฮง),Huasenghong Dim Sum,no_data,0,False
-Oishi (Ramen/Eaterium/Grand),Oishi,ok,86,True
+Oishi (Ramen/Eaterium/Grand),Oishi,ok,100,True
 Khai Wan Baan Sushi (ไข่หวานบ้านซูชิ),Khai Wan Baan Sushi,no_data,0,False
 Acai Story,Acai Story,ok,100,True
-Ma La Tang (หมาล่าทั่ง),Ma La Tang,ok,89,True
+Ma La Tang (หมาล่าทั่ง),Ma La Tang,ok,100,True
 ข้าวแกงเฮียเพ้ง,ข้าวแกงเฮียเพ้ง,ok,100,True
 Salad Factory,Salad Factory,ok,100,True
 Domino's Pizza,Domino's Pizza,ok,100,True
@@ -60,10 +60,10 @@ Wallace,Wallace,ok,100,True
 Taco Bell,Taco Bell,ok,100,True
 Mr. Bao Malatang,Mr. Bao Malatang,no_data,0,False
 Nittaya Gai Yang (นิตยาไก่ย่าง),Nittaya Gai Yang,no_data,0,False
-Lucky Suki,Lucky Suki,ok,100,True
+Lucky Suki,Lucky Suki,ok,81,True
 Dairy Queen (แดรี่ควีน),Dairy Queen,ok,100,True
 Gugu Chicken,Gugu Chicken,ok,100,True
-ลูกชิ้นปลาบรรทัดทอง ที่1 จส.100,ลูกชิ้นปลาบรรทัดทอง ที่1 จส.100,all_zero,0,False
+ลูกชิ้นปลาบรรทัดทอง ที่1 จส.100,ลูกชิ้นปลาบรรทัดทอง ที่1 จส.100,no_data,0,False
 Maru Waffle (มารุวาฟเฟิล),Maru Waffle,ok,100,True
 โอ้กะจู๋,โอ้กะจู๋,ok,100,True
 Sizzler,Sizzler,ok,100,True
@@ -79,7 +79,7 @@ GINGER FARM kitchen,GINGER FARM kitchen,ok,100,True
 SEE FAH,SEE FAH,ok,100,True
 Have A Zeed,Have A Zeed,ok,100,True
 Yi Ja Suki Mala (อี้จาสุกี้หม่าล่า),Yi Ja Suki Mala,no_data,0,False
-ZUS Coffee,ZUS Coffee,ok,100,True
+ZUS Coffee,ZUS Coffee,ok,92,True
 เคนชิน อิซากายะ,เคนชิน อิซากายะ,ok,100,True
 Berlin's Doner Kebab,Berlin's Doner Kebab,ok,100,True
 Solsot,Solsot,ok,100,True
@@ -92,8 +92,8 @@ Raja Bamee Giew (ราชาบะหมี่เกี๊ยว),Raja Bamee Gi
 Pepper Lunch,Pepper Lunch,ok,100,True
 Tenjo Sushi & Yakiniku Buffet,Tenjo Sushi & Yakiniku Buffet,ok,100,True
 Kumpoon,Kumpoon,ok,100,True
-Din Tai Fung,Din Tai Fung,ok,100,True
-One to Two Coffee Company,One to Two Coffee Company,no_data,0,False
+Din Tai Fung,Din Tai Fung,ok,89,True
+One to Two Coffee Company,One to Two Coffee Company,ok,100,True
 MAiSEN,MAiSEN,ok,100,True
 Coffee Beans By Dao,Coffee Beans By Dao,ok,100,True
 Fam Time Steak and Pasta,Fam Time Steak and Pasta,ok,100,True
@@ -103,13 +103,13 @@ Mos Burger,Mos Burger,ok,100,True
 กันเอง Ye Lai Xiang 夜来香,กันเอง Ye Lai Xiang 夜来香,no_data,0,False
 โกอ่างข้าวมันไก่ประตูน้ำ,โกอ่างข้าวมันไก่ประตูน้ำ,ok,100,True
 ทองสมิทธ์,ทองสมิทธ์,ok,100,True
-OMD by Teppen,OMD by Teppen,ok,100,True
+OMD by Teppen,OMD by Teppen,ok,33,True
 Sukishi,Sukishi,ok,100,True
 ลิ้มเหล่าโหงว,ลิ้มเหล่าโหงว,ok,100,True
 Neo Suki,Neo Suki,ok,100,True
 Mozza,Mozza,ok,100,True
 Chao Doi Coffee (ชาวดอย),Chao Doi Coffee,ok,100,True
-Hasul,Hasul,ok,99,True
+Hasul,Hasul,ok,81,True
 Roots,Roots,ok,100,True
 เฟยเฟย หม่าล่าทัง,เฟยเฟย หม่าล่าทัง,ok,100,True
 โจ๊กหมูทอง,โจ๊กหมูทอง,ok,100,True
@@ -133,7 +133,7 @@ Ramyun Kitchen,Ramyun Kitchen,ok,100,True
 Sushi Hiro,Sushi Hiro,ok,100,True
 Ippudo,Ippudo,ok,100,True
 ร้านกับข้าวกับปลา,ร้านกับข้าวกับปลา,ok,100,True
-Baan Ying Original Siam Kitchen,Baan Ying Original Siam Kitchen,all_zero,0,False
+Baan Ying Original Siam Kitchen,Baan Ying Original Siam Kitchen,ok,100,True
 Smizzle Burger,Smizzle Burger,ok,100,True
 Shichi Japanese Restaurant,Shichi Japanese Restaurant,ok,100,True
 KABOCHA SUSHI,KABOCHA SUSHI,ok,100,True
@@ -147,10 +147,10 @@ Grill Yamaya,Grill Yamaya,ok,100,True
 Sushi Masa,Sushi Masa,ok,100,True
 Tonkatsu AOKI,Tonkatsu AOKI,ok,100,True
 Zafran Eatery,Zafran Eatery,ok,100,True
-Chicken Roast Coffee,Chicken Roast Coffee,ok,100,True
-Chok Dee Dim Sum (โชคดีติ่มซำ),Chok Dee Dim Sum,all_zero,0,False
+Chicken Roast Coffee,Chicken Roast Coffee,no_data,0,False
+Chok Dee Dim Sum (โชคดีติ่มซำ),Chok Dee Dim Sum,ok,100,True
 โต๊ะคิม Toh Kim,โต๊ะคิม Toh Kim,no_data,0,False
-ข้าวซอยลำดวนฟ้าฮ่ามเชียงใหม่,ข้าวซอยลำดวนฟ้าฮ่ามเชียงใหม่,all_zero,0,False
+ข้าวซอยลำดวนฟ้าฮ่ามเชียงใหม่,ข้าวซอยลำดวนฟ้าฮ่ามเชียงใหม่,no_data,0,False
 โจ๊กสามย่าน,โจ๊กสามย่าน,ok,100,True
 ก๋วยเตี๋ยวเรือสามแซ่บ,ก๋วยเตี๋ยวเรือสามแซ่บ,ok,100,True
 อิปปุโดะ,อิปปุโดะ,ok,100,True
@@ -166,10 +166,10 @@ BreadTalk,BreadTalk,ok,100,True
 Aeb Saeb (แอบแซ่บ),Aeb Saeb,no_data,0,False
 Ringer Hut,Ringer Hut,ok,100,True
 Minami,Minami,ok,100,True
-MAKAI Acai Bar,MAKAI Acai Bar,no_data,0,False
+MAKAI Acai Bar,MAKAI Acai Bar,ok,100,True
 ท่านพ่อซาลาเปา,ท่านพ่อซาลาเปา,ok,100,True
 เตี๋ยวเรือเสาวรีย์,เตี๋ยวเรือเสาวรีย์,ok,100,True
-โอ บอง แปง,โอ บอง แปง,ok,81,True
+โอ บอง แปง,โอ บอง แปง,ok,100,True
 ครัวอัปษร,ครัวอัปษร,ok,100,True
 ก๋วยเตี๋ยวต้มยำกากหมูสูตรโบราณ,ก๋วยเตี๋ยวต้มยำกากหมูสูตรโบราณ,ok,100,True
 Bake a Wish,Bake a Wish,ok,100,True
@@ -205,12 +205,12 @@ BLUE CHÉRI COFFEE,BLUE CHÉRI COFFEE,no_data,0,False
 Cioccolatitaliani,Cioccolatitaliani,ok,100,True
 MAMAFU,MAMAFU,no_data,0,False
 Lucky Panda,Lucky Panda,ok,100,True
-Dusit Gourmet,Dusit Gourmet,ok,65,True
-ไทยรุ่งเรือง เย็นตาโฟ เจริญผล,ไทยรุ่งเรือง เย็นตาโฟ เจริญผล,no_data,0,False
-แซ่บอีลี่,แซ่บอีลี่,ok,100,True
+Dusit Gourmet,Dusit Gourmet,ok,100,True
+ไทยรุ่งเรือง เย็นตาโฟ เจริญผล,ไทยรุ่งเรือง เย็นตาโฟ เจริญผล,ok,100,True
+แซ่บอีลี่,แซ่บอีลี่,ok,85,True
 Dean & Deluca,Dean & Deluca,ok,100,True
-Mezzo Coffee,Mezzo Coffee,ok,29,True
-เซ็นเรสเตอร์รอง,เซ็นเรสเตอร์รอง,no_data,0,False
+Mezzo Coffee,Mezzo Coffee,ok,100,True
+เซ็นเรสเตอร์รอง,เซ็นเรสเตอร์รอง,ok,100,True
 Maison Roru,Maison Roru,ok,100,True
 K Coffee by UCC,K Coffee by UCC,no_data,0,False
 โค ลิมิเต็ด,โค ลิมิเต็ด,ok,100,True
@@ -225,7 +225,7 @@ Simmer by Praha,Simmer by Praha,no_data,0,False
 Maji Curry,Maji Curry,ok,100,True
 Kuay Teow Ruea Took Pak (ก๋วยเตี๋ยวเรือถูกปาก),Kuay Teow Ruea Took Pak,no_data,0,False
 Food Exchange,Food Exchange,ok,100,True
-คริสปี้ ครีม,คริสปี้ ครีม,ok,100,True
+คริสปี้ ครีม,คริสปี้ ครีม,ok,97,True
 Paris Mikki,Paris Mikki,ok,100,True
 QQ Dessert,QQ Dessert,ok,100,True
 SiamSeafood,SiamSeafood,no_data,0,False
@@ -237,7 +237,7 @@ Gai Yang Khao Suan Kwang (ไก่ย่างเขาสวนกวาง),G
 Antico Fornaio,Antico Fornaio,ok,100,True
 MENSHO TOKYO,MENSHO TOKYO,ok,100,True
 Kad Kokoa,Kad Kokoa,ok,100,True
-Brassica Doughnuts,Brassica Doughnuts,ok,88,True
+Brassica Doughnuts,Brassica Doughnuts,ok,100,True
 ส้มตำอุบล หมูจุ่มผู้กองหวาน,ส้มตำอุบล หมูจุ่มผู้กองหวาน,no_data,0,False
 Victoria,Victoria,ok,100,True
 Dosa Express,Dosa Express,no_data,0,False
@@ -253,16 +253,16 @@ Buddy's Bar & Grill,Buddy's Bar & Grill,no_data,0,False
 Champ Noodle (ก๋วยเตี๋ยวแชมป์),Champ Noodle,no_data,0,False
 Roastniyom Coffee,Roastniyom Coffee,ok,100,True
 Coffee by Farida Ali Restaurant,Coffee by Farida Ali Restaurant,no_data,0,False
-Dum Handi Biryani,Dum Handi Biryani,all_zero,0,False
+Dum Handi Biryani,Dum Handi Biryani,ok,100,True
 Boon Tong Kee,Boon Tong Kee,ok,100,True
-GATTA CAfe,GATTA CAfe,no_data,0,False
+GATTA CAfe,GATTA CAfe,ok,100,True
 Cafe Kaldi,Cafe Kaldi,ok,100,True
 Indiagate,Indiagate,ok,100,True
 Mil Toast House,Mil Toast House,ok,100,True
 ร้านอาหารจีนโฟร์ซีซั่นส์,ร้านอาหารจีนโฟร์ซีซั่นส์,no_data,0,False
-โต้ว น้ำเต้าหู้,โต้ว น้ำเต้าหู้,ok,94,True
+โต้ว น้ำเต้าหู้,โต้ว น้ำเต้าหู้,ok,100,True
 ซาวเส้น พารากอน,ซาวเส้น พารากอน,no_data,0,False
-เคลพอทคิง,เคลพอทคิง,ok,79,True
+เคลพอทคิง,เคลพอทคิง,ok,100,True
 Izakaya Hotei,Izakaya Hotei,ok,100,True
 ML5cafe&coffee,ML5cafe&coffee,no_data,0,False
 COF AND COW,COF AND COW,ok,100,True
@@ -294,7 +294,7 @@ Crackhouse,Crackhouse,ok,100,True
 ปิ้งเนย,ปิ้งเนย,ok,100,True
 Lucky’s Hungry,Lucky’s Hungry,no_data,0,False
 Mae Sri Ruen,Mae Sri Ruen,ok,100,True
-Peppery Thai Bistro,Peppery Thai Bistro,ok,60,True
+Peppery Thai Bistro,Peppery Thai Bistro,ok,100,True
 The Library,The Library,ok,100,True
 ร้านลาบยโสธร,ร้านลาบยโสธร,ok,100,True
 ตะลิงปลิง,ตะลิงปลิง,ok,100,True
@@ -303,25 +303,25 @@ Haidilao,Haidilao,ok,100,True
 คาเทอิ ชาบู,คาเทอิ ชาบู,ok,100,True
 D'ARK,D'ARK,ok,100,True
 Bread Street Kitchen & Bar,Bread Street Kitchen & Bar,ok,100,True
-Baker Bricks,Baker Bricks,all_zero,0,False
-Zaap Classic,Zaap Classic,no_data,0,False
+Baker Bricks,Baker Bricks,ok,100,True
+Zaap Classic,Zaap Classic,ok,100,True
 321BBQ,321BBQ,no_data,0,False
 Toby's,Toby's,ok,100,True
 Ozawa Ramen,Ozawa Ramen,ok,100,True
 OSAKA OHSHO,OSAKA OHSHO,ok,100,True
-Hunter Poke,Hunter Poke,all_zero,0,False
+Hunter Poke,Hunter Poke,ok,100,True
 ใสสะอาด ก๋วยเตี๋ยวลูกชิ้นน้ำใส,ใสสะอาด ก๋วยเตี๋ยวลูกชิ้นน้ำใส,no_data,0,False
 MTCH,MTCH,ok,100,True
-Pinki's Deli,Pinki's Deli,ok,48,True
+Pinki's Deli,Pinki's Deli,ok,100,True
 มาหาหน่อย หม่าล่าทั่ง,มาหาหน่อย หม่าล่าทั่ง,ok,100,True
 Tasty Mala,Tasty Mala,no_data,0,False
 GaGa Udon House,GaGa Udon House,ok,100,True
 Somtamnua,Somtamnua,ok,100,True
 ก๋วยจั๊บมิสเตอร์โจ,ก๋วยจั๊บมิสเตอร์โจ,ok,100,True
-MONTY'S,MONTY'S,no_data,0,False
+MONTY'S,MONTY'S,ok,100,True
 ครัวดอกไม้ขาว,ครัวดอกไม้ขาว,ok,100,True
 LAVITA,LAVITA,ok,100,True
-Dots Coffee,Dots Coffee,no_data,0,False
+Dots Coffee,Dots Coffee,ok,100,True
 กิตติก๋วยเตี๋ยวเป็ด,กิตติก๋วยเตี๋ยวเป็ด,ok,100,True
 PRALET,PRALET,ok,100,True
 เฮียให้,เฮียให้,ok,100,True
@@ -345,7 +345,7 @@ Adam n Eve,Adam n Eve,ok,100,True
 นายเม้งบะหมี่ปู เกี๊ยวกุ้งยักษ์,นายเม้งบะหมี่ปู เกี๊ยวกุ้งยักษ์,no_data,0,False
 MUGI,MUGI,ok,100,True
 ก๋วยเตี๋ยวคั่วไก่ เจ๊เค็ง เจ๊งิ้ม,ก๋วยเตี๋ยวคั่วไก่ เจ๊เค็ง เจ๊งิ้ม,no_data,0,False
-Kitokki Gelateria,Kitokki Gelateria,all_zero,0,False
+Kitokki Gelateria,Kitokki Gelateria,no_data,0,False
 ZURU Contemporary Japanese Flavors,ZURU Contemporary Japanese Flavors,ok,100,True
 Jerome Cheesecake,Jerome Cheesecake,ok,100,True
 ผัดไทยไฟทะลุ,ผัดไทยไฟทะลุ,ok,100,True
@@ -354,9 +354,9 @@ Kenny's BKK,Kenny's BKK,ok,100,True
 เล ลาว,เล ลาว,ok,100,True
 Harudot by Nana,Harudot by Nana,ok,100,True
 Tutto Matto,Tutto Matto,no_data,0,False
-Kaizen Sushi Hibachi,Kaizen Sushi Hibachi,ok,93,True
+Kaizen Sushi Hibachi,Kaizen Sushi Hibachi,ok,100,True
 วราภรณ์ ซาลาเปา,วราภรณ์ ซาลาเปา,ok,100,True
-ครัวจำแลงแปลงกาย,ครัวจำแลงแปลงกาย,ok,100,True
+ครัวจำแลงแปลงกาย,ครัวจำแลงแปลงกาย,no_data,0,False
 Underdog Microbrewery,Underdog Microbrewery,ok,100,True
 Onkijung Thailand,Onkijung Thailand,ok,100,True
 เท็กซัสสุกี้,เท็กซัสสุกี้,ok,100,True
@@ -368,21 +368,21 @@ GRAIN,GRAIN,ok,100,True
 MeetMoon,MeetMoon,ok,100,True
 UNO Coffee,UNO Coffee,ok,100,True
 ข้าวมันไก่เบตง จางเจียหยี,ข้าวมันไก่เบตง จางเจียหยี,ok,100,True
-ก๋วยเตี๋ยวเรือกรุงทอง,ก๋วยเตี๋ยวเรือกรุงทอง,no_data,0,False
+ก๋วยเตี๋ยวเรือกรุงทอง,ก๋วยเตี๋ยวเรือกรุงทอง,ok,100,True
 Nom Sod Phra Nakhon (นมสดพระนคร),Nom Sod Phra Nakhon,no_data,0,False
 JOE WINGS,JOE WINGS,ok,100,True
-Bincho Japanese Charcoal Grilled,Bincho Japanese Charcoal Grilled,ok,81,True
+Bincho Japanese Charcoal Grilled,Bincho Japanese Charcoal Grilled,ok,100,True
 Benihana,Benihana,ok,100,True
 หลายรส,หลายรส,ok,100,True
 Shizen Shabu,Shizen Shabu,ok,100,True
 โจ๊กสยาม,โจ๊กสยาม,ok,100,True
 กินกันจัง Shabu Cheese,กินกันจัง Shabu Cheese,no_data,0,False
 บ้านคุณย่า,บ้านคุณย่า,ok,100,True
-ซีอานเยี่ยม,ซีอานเยี่ยม,no_data,0,False
-ต้มตุ๋น แจ่วฮ้อน,ต้มตุ๋น แจ่วฮ้อน,all_zero,0,False
+ซีอานเยี่ยม,ซีอานเยี่ยม,ok,100,True
+ต้มตุ๋น แจ่วฮ้อน,ต้มตุ๋น แจ่วฮ้อน,no_data,0,False
 Ekkamai Chicken Rice,Ekkamai Chicken Rice,no_data,0,False
 Black Pepper Steak,Black Pepper Steak,ok,100,True
-Katei Shabu,Katei Shabu,ok,100,True
+Katei Shabu,Katei Shabu,ok,94,True
 ตำมั่ว,ตำมั่ว,ok,100,True
 เย็นตาโฟเครื่องทรง โดย อ.มัลลิการ์,เย็นตาโฟเครื่องทรง โดย อ.มัลลิการ์,no_data,0,False
 Fantuan Thailand,Fantuan Thailand,ok,100,True
@@ -394,7 +394,7 @@ The Roof,The Roof,ok,100,True
 สลัด แฟคทอรี่,สลัด แฟคทอรี่,ok,100,True
 กูโรตีชาชัก,กูโรตีชาชัก,ok,100,True
 ท่าเรือ ก๋วยเตี๋ยวเรือ,ท่าเรือ ก๋วยเตี๋ยวเรือ,ok,100,True
-ฟู่ฟู่ ไต้หวันนีส ชาบูบุฟเฟต์,ฟู่ฟู่ ไต้หวันนีส ชาบูบุฟเฟต์,all_zero,0,False
+ฟู่ฟู่ ไต้หวันนีส ชาบูบุฟเฟต์,ฟู่ฟู่ ไต้หวันนีส ชาบูบุฟเฟต์,ok,100,True
 TigerMala老虎烧烤,TigerMala老虎烧烤,ok,100,True
 Soul Cha,Soul Cha,no_data,0,False
 หัวปลาช่องนนทรี,หัวปลาช่องนนทรี,ok,100,True
@@ -406,10 +406,10 @@ I AM HERE กะเพราปากจัด,I AM HERE กะเพราป�
 OKO おこ Japanese Pot Rice,OKO おこ Japanese Pot Rice,no_data,0,False
 ร้านดอยคำ,ร้านดอยคำ,ok,100,True
 Firepork,Firepork,ok,100,True
-ซัวเถา 汕头饭店,ซัวเถา 汕头饭店,ok,100,True
+ซัวเถา 汕头饭店,ซัวเถา 汕头饭店,no_data,0,False
 FitFish ปลาย่าง อาหารคลีน,FitFish ปลาย่าง อาหารคลีน,no_data,0,False
 Yum yum,Yum yum,ok,100,True
-ชาบูแต้จิ๋ว เลิศเลิศ,ชาบูแต้จิ๋ว เลิศเลิศ,ok,78,True
+ชาบูแต้จิ๋ว เลิศเลิศ,ชาบูแต้จิ๋ว เลิศเลิศ,ok,100,True
 AT HOME CHIFFON,AT HOME CHIFFON,ok,100,True
 ข้าวต้มปลาสวนรื่น,ข้าวต้มปลาสวนรื่น,ok,100,True
 Zhangliang Malatang 张亮麻辣烫,Zhangliang Malatang 张亮麻辣烫,no_data,0,False
@@ -419,9 +419,9 @@ ChaaChaa Malatang,ChaaChaa Malatang,ok,100,True
 Sawasdee Banh Mi,Sawasdee Banh Mi,no_data,0,False
 Blue Coffee,Blue Coffee,ok,100,True
 ข้าวมันไก่,ข้าวมันไก่,ok,100,True
-Eat Am Are,Eat Am Are,ok,100,True
+Eat Am Are,Eat Am Are,ok,90,True
 DROP BY DOUGH,DROP BY DOUGH,ok,100,True
-มาเฟียฮอตพอต ชาบูหม่าล่า,มาเฟียฮอตพอต ชาบูหม่าล่า,all_zero,0,False
+มาเฟียฮอตพอต ชาบูหม่าล่า,มาเฟียฮอตพอต ชาบูหม่าล่า,ok,100,True
 Y'EST WORKS Coffee Bar,Y'EST WORKS Coffee Bar,no_data,0,False
 The Loft,The Loft,ok,100,True
 Tonkatsu Wako,Tonkatsu Wako,ok,100,True
@@ -475,9 +475,9 @@ Yoba’s Specialty Greek Yogurt,Yoba’s Specialty Greek Yogurt,no_data,0,False
 ปังเว้ยเฮ้ย,ปังเว้ยเฮ้ย,ok,100,True
 Prime Burger,Prime Burger,ok,100,True
 Kinnaree,Kinnaree,ok,100,True
-ก็เพราะ กะเพรา,ก็เพราะ กะเพรา,ok,92,True
-อร่อยเฉย กะเพราถาด,อร่อยเฉย กะเพราถาด,no_data,0,False
-Gordon Ramsay Street Burger,Gordon Ramsay Street Burger,ok,63,True
+ก็เพราะ กะเพรา,ก็เพราะ กะเพรา,ok,100,True
+อร่อยเฉย กะเพราถาด,อร่อยเฉย กะเพราถาด,ok,100,True
+Gordon Ramsay Street Burger,Gordon Ramsay Street Burger,ok,100,True
 Al-Khayma,Al-Khayma,no_data,0,False
 ร้านอาหารและคาเฟ่สวีเดน,ร้านอาหารและคาเฟ่สวีเดน,no_data,0,False
 อรรถรส,อรรถรส,ok,100,True
@@ -490,8 +490,8 @@ Fumi Japanese Cuisine,Fumi Japanese Cuisine,no_data,0,False
 หยกสด ขนมไทยใบเตยแท้ 100%,หยกสด ขนมไทยใบเตยแท้ 100%,no_data,0,False
 วาสนาหมูกะทะ,วาสนาหมูกะทะ,ok,100,True
 ร้านเปลว ก๋วยเตี๋ยวต้มยำโบราณ นครปฐม,ร้านเปลว ก๋วยเตี๋ยวต้มยำโบราณ นครปฐม,no_data,0,False
-ก๋วยจั๊บ 3 วัน,ก๋วยจั๊บ 3 วัน,ok,100,True
-ร้านข้าว,ร้านข้าว,ok,100,True
+ก๋วยจั๊บ 3 วัน,ก๋วยจั๊บ 3 วัน,no_data,0,False
+ร้านข้าว,ร้านข้าว,ok,91,True
 หม่านฟู่หยวน,หม่านฟู่หยวน,ok,100,True
 SPICE,SPICE,ok,100,True
 Secret Chamber,Secret Chamber,ok,100,True
@@ -501,10 +501,10 @@ Kyoto Ramen Hachicken,Kyoto Ramen Hachicken,ok,100,True
 Cabbages & Condoms,Cabbages & Condoms,ok,100,True
 ชัยโภชนา,ชัยโภชนา,ok,100,True
 iO Italian Osteria,iO Italian Osteria,ok,100,True
-SEKI HAND ROLL AND SUSHI BAR,SEKI HAND ROLL AND SUSHI BAR,ok,100,True
+SEKI HAND ROLL AND SUSHI BAR,SEKI HAND ROLL AND SUSHI BAR,no_data,0,False
 KhuaKlingPakSod,KhuaKlingPakSod,no_data,0,False
 ศรีขมิ้น,ศรีขมิ้น,ok,100,True
-ร้านสมานฉันท์,ร้านสมานฉันท์,ok,48,True
+ร้านสมานฉันท์,ร้านสมานฉันท์,ok,100,True
 Steak,Steak,ok,100,True
 กิวมะ,กิวมะ,ok,100,True
 Yoppa Yogurt,Yoppa Yogurt,ok,100,True
@@ -513,11 +513,11 @@ Yoppa Yogurt,Yoppa Yogurt,ok,100,True
 Kinroll,Kinroll,ok,100,True
 The Tavern,The Tavern,ok,100,True
 Avant เอวองท์,Avant เอวองท์,no_data,0,False
-V/S COFFEE,V/S COFFEE,ok,100,True
+V/S COFFEE,V/S COFFEE,no_data,0,False
 Lim lao Ngow x Cloud Dragon,Lim lao Ngow x Cloud Dragon,no_data,0,False
 Santa Fe,Santa Fe,ok,100,True
-Ms.Jigger,Ms.Jigger,ok,81,True
-Stock.Room,Stock.Room,ok,95,True
+Ms.Jigger,Ms.Jigger,ok,100,True
+Stock.Room,Stock.Room,ok,100,True
 Berthold Delikatessen,Berthold Delikatessen,no_data,0,False
 TrueSphere,TrueSphere,ok,100,True
 Ninetails on Radio Cafe & Bar,Ninetails on Radio Cafe & Bar,no_data,0,False
@@ -535,7 +535,7 @@ Flourish,Flourish,ok,100,True
 JTAP,JTAP,ok,100,True
 เมซง ไซ่ง่อน,เมซง ไซ่ง่อน,no_data,0,False
 Ki Izakaya,Ki Izakaya,ok,100,True
-Besides Umi,Besides Umi,ok,82,True
+Besides Umi,Besides Umi,ok,100,True
 เทพนคร หลังสวน,เทพนคร หลังสวน,no_data,0,False
 Langsuan Coffee House,Langsuan Coffee House,ok,100,True
 裕景轩 ยู่จิ่งซวน ภัตตาคารอาหารจีน,裕景轩 ยู่จิ่งซวน ภัตตาคารอาหารจีน,no_data,0,False
@@ -568,23 +568,23 @@ HOPPE Coffeehouse,HOPPE Coffeehouse,ok,100,True
 ลูกอิน ลูกจัน,ลูกอิน ลูกจัน,ok,100,True
 Café Claire,Café Claire,no_data,0,False
 L'Escargot Bistro,L'Escargot Bistro,no_data,0,False
-VILAS วิลาศ,VILAS วิลาศ,no_data,0,False
+VILAS วิลาศ,VILAS วิลาศ,ok,100,True
 LAWOI',LAWOI',no_data,0,False
 Lyon,Lyon,ok,100,True
-Medici Playhouse Italian Restaurant & Bar Bangkok,Medici Playhouse Italian Restaurant & Bar Bangkok,ok,59,True
+Medici Playhouse Italian Restaurant & Bar Bangkok,Medici Playhouse Italian Restaurant & Bar Bangkok,ok,100,True
 El Gaucho Langsuan,El Gaucho Langsuan,no_data,0,False
 Vaso,Vaso,ok,100,True
 The Wine Merchant Lang Suan,The Wine Merchant Lang Suan,no_data,0,False
-เล็กใหญ่ก๋วยเตี๋ยวต้มยำโบราณ,เล็กใหญ่ก๋วยเตี๋ยวต้มยำโบราณ,all_zero,0,False
+เล็กใหญ่ก๋วยเตี๋ยวต้มยำโบราณ,เล็กใหญ่ก๋วยเตี๋ยวต้มยำโบราณ,ok,100,True
 Le Salon Café Bangkok,Le Salon Café Bangkok,no_data,0,False
-อากู๋ ข้าวผัดปู,อากู๋ ข้าวผัดปู,no_data,0,False
+อากู๋ ข้าวผัดปู,อากู๋ ข้าวผัดปู,ok,100,True
 Crimson Room,Crimson Room,ok,100,True
 Coffee Page,Coffee Page,ok,100,True
 The Speakeasy,The Speakeasy,ok,100,True
 โชไทอัน โตเกียว ชาบู ชาบู,โชไทอัน โตเกียว ชาบู ชาบู,no_data,0,False
-Baan Langsuan Bangkok,Baan Langsuan Bangkok,ok,87,True
+Baan Langsuan Bangkok,Baan Langsuan Bangkok,ok,100,True
 Shogun,Shogun,ok,100,True
-Little Sunshine Cafe,Little Sunshine Cafe,all_zero,0,False
+Little Sunshine Cafe,Little Sunshine Cafe,ok,100,True
 Sip & Co.,Sip & Co.,no_data,0,False
 Vistakitchen,Vistakitchen,no_data,0,False
 ก.ไก่ ข้าวมันไก่ตอน  Korkai Chicken Rice,ก.ไก่ ข้าวมันไก่ตอน  Korkai Chicken Rice,no_data,0,False
@@ -593,22 +593,22 @@ Metro On Wireless,Metro On Wireless,no_data,0,False
 Misho,Misho,ok,100,True
 CigarOne,CigarOne,no_data,0,False
 ตำมี่ ยำมี่,ตำมี่ ยำมี่,no_data,0,False
-PLAY Langsuan,PLAY Langsuan,all_zero,0,False
+PLAY Langsuan,PLAY Langsuan,ok,100,True
 PINN ROAST,PINN ROAST,no_data,0,False
 Restaurant I-Sang,Restaurant I-Sang,no_data,0,False
 ANJU Korean Rooftop Bar,ANJU Korean Rooftop Bar,ok,100,True
 โคด้า,โคด้า,ok,100,True
-The Lobby Lounge,The Lobby Lounge,all_zero,0,False
+The Lobby Lounge,The Lobby Lounge,ok,100,True
 Nonna Nella by Lenzi,Nonna Nella by Lenzi,ok,100,True
 Woo Tender Bangkok,Woo Tender Bangkok,ok,100,True
-Rob’s Berry,Rob’s Berry,ok,100,True
+Rob’s Berry,Rob’s Berry,no_data,0,False
 CHAR Bangkok,CHAR Bangkok,ok,100,True
 Saboten,Saboten,ok,100,True
-บ้านนอกเข้ากรุง,บ้านนอกเข้ากรุง,ok,100,True
+บ้านนอกเข้ากรุง,บ้านนอกเข้ากรุง,ok,81,True
 สวนบ้านหญิง,สวนบ้านหญิง,ok,100,True
-สถานี ฮงแด,สถานี ฮงแด,all_zero,0,False
+สถานี ฮงแด,สถานี ฮงแด,ok,100,True
 Häagen-Dazs,Häagen-Dazs,ok,100,True
-Hungry Tiger E-Sarn Shabu,Hungry Tiger E-Sarn Shabu,no_data,0,False
+Hungry Tiger E-Sarn Shabu,Hungry Tiger E-Sarn Shabu,ok,100,True
 "Holey Artisan Bakery and Cafe, Soi Ruamrudee","Holey Artisan Bakery and Cafe, Soi Ruamrudee",no_data,0,False
 Sushi Kuuya,Sushi Kuuya,ok,100,True
 "The Coffee Academics Thailand, Velaa Langsuan","The Coffee Academics Thailand, Velaa Langsuan",no_data,0,False
@@ -617,7 +617,7 @@ Glasshouse,Glasshouse,ok,100,True
 Kad Kreamery,Kad Kreamery,no_data,0,False
 Bowlito Sindhorn Building,Bowlito Sindhorn Building,no_data,0,False
 แตงโม แซ่บเวอร์,แตงโม แซ่บเวอร์,ok,100,True
-Bangkok'78,Bangkok'78,no_data,0,False
+Bangkok'78,Bangkok'78,ok,100,True
 จางเลี่ยง หม่าล่าทั่ง,จางเลี่ยง หม่าล่าทั่ง,ok,100,True
 La Po Po ลาโพโพ Chicken rice ร้านข้าวมันไก่ ถนนวิทยุ Witthayu Road,La Po Po ลาโพโพ Chicken rice ร้านข้าวมันไก่ ถนนวิทยุ Witthayu Road,no_data,0,False
 อาร์เธอร์,อาร์เธอร์,ok,100,True
@@ -625,11 +625,11 @@ Hashiri,Hashiri,ok,100,True
 Glaz Bar,Glaz Bar,no_data,0,False
 The Allium Bangkok,The Allium Bangkok,ok,100,True
 The Bakery,The Bakery,ok,100,True
-The House of Smooth Curry,The House of Smooth Curry,ok,80,True
+The House of Smooth Curry,The House of Smooth Curry,ok,100,True
 ร้านป้าแก้ว,ร้านป้าแก้ว,ok,100,True
-The Pink Garden,The Pink Garden,ok,100,True
+The Pink Garden,The Pink Garden,no_data,0,False
 The Silk Road,The Silk Road,ok,100,True
-Rain Tree Café,Rain Tree Café,ok,34,True
+Rain Tree Café,Rain Tree Café,ok,100,True
 โมโม่คาเฟ่,โมโม่คาเฟ่,no_data,0,False
 Area One Saladang Soi1,Area One Saladang Soi1,no_data,0,False
 ALLO HOUSE,ALLO HOUSE,ok,100,True
@@ -651,14 +651,14 @@ Sip Happens BKK,Sip Happens BKK,no_data,0,False
 yoka yoka,yoka yoka,ok,100,True
 Why Not Bar,Why Not Bar,ok,100,True
 Royal Osha,Royal Osha,ok,100,True
-御園 Misono Sushi & Sake Bar,御園 Misono Sushi & Sake Bar,all_zero,0,False
+御園 Misono Sushi & Sake Bar,御園 Misono Sushi & Sake Bar,ok,100,True
 Rudy,Rudy,ok,100,True
 Baan Glom Gig,Baan Glom Gig,ok,100,True
 Nahm,Nahm,ok,100,True
 สโมคกิ้ง ปั๊ก,สโมคกิ้ง ปั๊ก,no_data,0,False
-LUCKY APPLE,LUCKY APPLE,all_zero,0,False
+LUCKY APPLE,LUCKY APPLE,ok,100,True
 Lenzi Tuscan Kitchen,Lenzi Tuscan Kitchen,ok,100,True
-Trattoria Delina,Trattoria Delina,all_zero,0,False
+Trattoria Delina,Trattoria Delina,ok,100,True
 Sunrest,Sunrest,no_data,0,False
 Stumble Inn,Stumble Inn,no_data,0,False
 ครัวในบ้าน,ครัวในบ้าน,ok,100,True
@@ -666,14 +666,14 @@ Stumble Inn,Stumble Inn,no_data,0,False
 Madras Darbar Indian Restaurant,Madras Darbar Indian Restaurant,ok,100,True
 Gianni Ristorante,Gianni Ristorante,ok,100,True
 Hyde & Seek Athenee,Hyde & Seek Athenee,no_data,0,False
-ร้านชามทอง,ร้านชามทอง,ok,98,True
+ร้านชามทอง,ร้านชามทอง,ok,100,True
 มาสซิเลีย,มาสซิเลีย,ok,100,True
 Hippopotoshi,Hippopotoshi,no_data,0,False
 Zen Den Coffee House,Zen Den Coffee House,no_data,0,False
 นิค,นิค,ok,100,True
 Celadon,Celadon,ok,100,True
 Witch's Oyster Tavern,Witch's Oyster Tavern,ok,100,True
-Sala Rossa,Sala Rossa,no_data,0,False
+Sala Rossa,Sala Rossa,ok,17,True
 บิทเทอร์แมน,บิทเทอร์แมน,no_data,0,False
 Evo et Wines Athenee,Evo et Wines Athenee,no_data,0,False
 OKASAN | Modern Izakaya & Bar,OKASAN | Modern Izakaya & Bar,ok,100,True
@@ -708,7 +708,7 @@ Neil's Bake Shoppe,Neil's Bake Shoppe,ok,100,True
 Shelly House Bangkok,Shelly House Bangkok,ok,100,True
 บูล แอนด์ แบร์,บูล แอนด์ แบร์,no_data,0,False
 หม่าม้าปุก ก๋วยเตี๋ยวคอหมูย่าง,หม่าม้าปุก ก๋วยเตี๋ยวคอหมูย่าง,no_data,0,False
-Colonnade,Colonnade,ok,100,True
+Colonnade,Colonnade,no_data,0,False
 "Sato no Udon, The Mercury Ville Branch","Sato no Udon, The Mercury Ville Branch",no_data,0,False
 Saan Somtum Bar,Saan Somtum Bar,no_data,0,False
 Savoey Seafood Co.the mercury ville,Savoey Seafood Co.the mercury ville,no_data,0,False
@@ -719,8 +719,8 @@ Sarnies Roastery,Sarnies Roastery,ok,100,True
 Sakana To Sakana,Sakana To Sakana,ok,100,True
 อาราบิก้า วัน ซิตี้ เซ็นเตอร์,อาราบิก้า วัน ซิตี้ เซ็นเตอร์,no_data,0,False
 บางกอกโบลด์ เซ็นทรัล แอมบาสซี,บางกอกโบลด์ เซ็นทรัล แอมบาสซี,no_data,0,False
-อีสานแซ่บ,อีสานแซ่บ,ok,100,True
-Arun Thai Cuisine by SEE FAH,Arun Thai Cuisine by SEE FAH,all_zero,0,False
+อีสานแซ่บ,อีสานแซ่บ,ok,90,True
+Arun Thai Cuisine by SEE FAH,Arun Thai Cuisine by SEE FAH,ok,100,True
 Chang Canvas,Chang Canvas,ok,100,True
 Changwon,Changwon,ok,100,True
 แฮฟ อะ ซี้ด,แฮฟ อะ ซี้ด,no_data,0,False
@@ -728,33 +728,33 @@ Reiwa Soba 令和そば 本店,Reiwa Soba 令和そば 本店,no_data,0,False
 เผ็ด เผ็ด ป๊อบ,เผ็ด เผ็ด ป๊อบ,no_data,0,False
 เนื้อแน่น ข้าวหน้าหมูย่าง,เนื้อแน่น ข้าวหน้าหมูย่าง,no_data,0,False
 Kam's Roast Express,Kam's Roast Express,no_data,0,False
-KAGONOYA Mercury Ville,KAGONOYA Mercury Ville,all_zero,0,False
+KAGONOYA Mercury Ville,KAGONOYA Mercury Ville,no_data,0,False
 iO Italian Osteria Hansar,iO Italian Osteria Hansar,ok,100,True
 Insomnia Coffee House,Insomnia Coffee House,no_data,0,False
 KATSUSHIN CENTRAL CHIDLOM,KATSUSHIN CENTRAL CHIDLOM,no_data,0,False
 ครัวแม่ศรีเรือน,ครัวแม่ศรีเรือน,ok,100,True
 Honeyful Central Embassy,Honeyful Central Embassy,no_data,0,False
-La Mía,La Mía,no_data,0,False
+La Mía,La Mía,ok,100,True
 Lumpini Food Court,Lumpini Food Court,no_data,0,False
 Public Market,Public Market,ok,100,True
 Café DIOR by Mauro Colagreco,Café DIOR by Mauro Colagreco,no_data,0,False
 ARIZUKI HANSAR BANGKOK,ARIZUKI HANSAR BANGKOK,no_data,0,False
-ลา สกาล่า,ลา สกาล่า,all_zero,0,False
+ลา สกาล่า,ลา สกาล่า,ok,100,True
 Koto Tea Space,Koto Tea Space,no_data,0,False
 สงวนศรี,สงวนศรี,ok,100,True
-Honmono Sushi Central Embassy,Honmono Sushi Central Embassy,no_data,0,False
-พาสต้าอาม่า ศาลาแดง,พาสต้าอาม่า ศาลาแดง,all_zero,0,False
+Honmono Sushi Central Embassy,Honmono Sushi Central Embassy,ok,100,True
+พาสต้าอาม่า ศาลาแดง,พาสต้าอาม่า ศาลาแดง,no_data,0,False
 Stolen Sala | Rooftop Café and Restaurant,Stolen Sala | Rooftop Café and Restaurant,ok,100,True
 Sexy Pizza Pizza Bar & Tapas,Sexy Pizza Pizza Bar & Tapas,no_data,0,False
 Brooklyn Baker,Brooklyn Baker,ok,100,True
 Biscotti,Biscotti,ok,100,True
-Bonjour Bonsoir,Bonjour Bonsoir,no_data,0,False
+Bonjour Bonsoir,Bonjour Bonsoir,ok,100,True
 The Spice Market,The Spice Market,no_data,0,False
-Guilty Bangkok,Guilty Bangkok,ok,86,True
+Guilty Bangkok,Guilty Bangkok,ok,100,True
 Rest Up Coffee สาทร,Rest Up Coffee สาทร,no_data,0,False
-Brew dog,Brew dog,no_data,0,False
+Brew dog,Brew dog,ok,100,True
 Phi Thong Restaurant,Phi Thong Restaurant,no_data,0,False
-AQUA Bar Bangkok,AQUA Bar Bangkok,ok,68,True
+AQUA Bar Bangkok,AQUA Bar Bangkok,ok,100,True
 SOSHI,SOSHI,ok,100,True
 Zuma Bangkok,Zuma Bangkok,ok,100,True
 ROSELYN Café & Workspace,ROSELYN Café & Workspace,no_data,0,False
@@ -772,7 +772,7 @@ The St. Regis Bar,The St. Regis Bar,no_data,0,False
 Bo cafe,Bo cafe,ok,100,True
 a fox princess KITCHEN/ Central Chidlom,a fox princess KITCHEN/ Central Chidlom,no_data,0,False
 Tetsu Yakiniku,Tetsu Yakiniku,ok,100,True
-Madison Steak Avenue,Madison Steak Avenue,no_data,0,False
+Madison Steak Avenue,Madison Steak Avenue,ok,100,True
 The Dining Room,The Dining Room,ok,100,True
 IGNIV Bangkok อิกนีฟ แบงค็อก,IGNIV Bangkok อิกนีฟ แบงค็อก,no_data,0,False
 Ippudo Central Embassy,Ippudo Central Embassy,no_data,0,False
@@ -794,8 +794,8 @@ Seafood and Streetfood,Seafood and Streetfood,no_data,0,False
 "Elements, Inspired by Ciel Bleu","Elements, Inspired by Ciel Bleu",ok,100,True
 Embassy Room La Marina,Embassy Room La Marina,ok,100,True
 The Kicking Donkey,The Kicking Donkey,no_data,0,False
-doood! coffee,doood! coffee,ok,100,True
-Tomita Ramen CentralwOrld,Tomita Ramen CentralwOrld,no_data,0,False
+doood! coffee,doood! coffee,no_data,0,False
+Tomita Ramen CentralwOrld,Tomita Ramen CentralwOrld,ok,100,True
 ห้องอาหารยามาซาโตะ,ห้องอาหารยามาซาโตะ,no_data,0,False
 Muteki by Mugendai Central Embassy,Muteki by Mugendai Central Embassy,no_data,0,False
 Miss Hong Khao Man Gai,Miss Hong Khao Man Gai,no_data,0,False
@@ -810,30 +810,27 @@ Azabu Sabo,Azabu Sabo,ok,100,True
 Yardbird Cafe,Yardbird Cafe,no_data,0,False
 เดอะ บราซเซอร์รี,เดอะ บราซเซอร์รี,no_data,0,False
 เชค แช็ค เซ็นทรัลเวิลด์,เชค แช็ค เซ็นทรัลเวิลด์,no_data,0,False
-Madam Somtum,Madam Somtum,no_data,0,False
+Madam Somtum,Madam Somtum,ok,100,True
 SUNDRY,SUNDRY,ok,100,True
-Kazama Yakiniku Thailand,Kazama Yakiniku Thailand,all_zero,0,False
+Kazama Yakiniku Thailand,Kazama Yakiniku Thailand,ok,100,True
 พีค็อก อัลลีย์,พีค็อก อัลลีย์,no_data,0,False
 ฟรอนท์ รูม,ฟรอนท์ รูม,no_data,0,False
 Luscious Creamery Central World,Luscious Creamery Central World,no_data,0,False
 ร้านอาหารข้าวสุข,ร้านอาหารข้าวสุข,ok,100,True
-ร้านจ๊อดจิ้มจุ่ม ซ.พระเจน 4,ร้านจ๊อดจิ้มจุ่ม ซ.พระเจน 4,no_data,0,False
-KOF Sathorn,KOF Sathorn,no_data,0,False
-Food Loft,Food Loft,no_data,0,False
-Iris & Wild Iris,Iris & Wild Iris,no_data,0,False
-Japanese Wagyu Champ Shoutaian,Japanese Wagyu Champ Shoutaian,ok,83,True
+Iris & Wild Iris,Iris & Wild Iris,ok,100,True
+Japanese Wagyu Champ Shoutaian,Japanese Wagyu Champ Shoutaian,ok,100,True
 ร้าน ไทยนิยม,ร้าน ไทยนิยม,ok,100,True
 ร้าน อาหารสวอน,ร้าน อาหารสวอน,ok,100,True
 Kongee by Gokfayuen,Kongee by Gokfayuen,no_data,0,False
 Tandoori Flame Nana,Tandoori Flame Nana,no_data,0,False
 ลิ้มเหล่าโหงว ก๋วยเตี๋ยว ลูกชิ้นปลาในตำนาน,ลิ้มเหล่าโหงว ก๋วยเตี๋ยว ลูกชิ้นปลาในตำนาน,no_data,0,False
 รส'นิยม เดอะ มาร์เก็ต Ros'niyom The Market,รส'นิยม เดอะ มาร์เก็ต Ros'niyom The Market,no_data,0,False
-The Cheesecake Factory Thailand,The Cheesecake Factory Thailand,no_data,0,False
+The Cheesecake Factory Thailand,The Cheesecake Factory Thailand,ok,100,True
 ร้านอาหารเม็กซิกัน ลาโมนิต้า,ร้านอาหารเม็กซิกัน ลาโมนิต้า,no_data,0,False
 ร้านอาหารเรดโอเวน,ร้านอาหารเรดโอเวน,no_data,0,False
 ร้านอาหารตำนานไทย นานา-เพลินจิต,ร้านอาหารตำนานไทย นานา-เพลินจิต,no_data,0,False
 The Summer Coffee,The Summer Coffee,ok,100,True
-Swirl Ruamrudee,Swirl Ruamrudee,all_zero,0,False
+Swirl Ruamrudee,Swirl Ruamrudee,ok,100,True
 Sushi Sora,Sushi Sora,ok,100,True
 % Arabica Bangkok Central Chidlom,% Arabica Bangkok Central Chidlom,no_data,0,False
 % Arabica One Bangkok,% Arabica One Bangkok,no_data,0,False
@@ -845,13 +842,13 @@ bEATs BAR,bEATs BAR,no_data,0,False
 ลุงหวังกะเพราพ่นไฟ,ลุงหวังกะเพราพ่นไฟ,ok,100,True
 RedSquare Rooftop Bar,RedSquare Rooftop Bar,ok,100,True
 Penthouse Bar + Grill,Penthouse Bar + Grill,ok,100,True
-Caleo,Caleo,ok,55,True
+Caleo,Caleo,ok,100,True
 Brass House Bangkok,Brass House Bangkok,ok,100,True
 ดิโอโร่,ดิโอโร่,ok,100,True
 Ploenchit All Day Dining Restaurant,Ploenchit All Day Dining Restaurant,no_data,0,False
 ถูกและดี,ถูกและดี,ok,100,True
 ดาวินคาเฟ่แอนด์บาร์,ดาวินคาเฟ่แอนด์บาร์,no_data,0,False
-โค ลิมิเต็ด เซ็นทรัลเวิลด์,โค ลิมิเต็ด เซ็นทรัลเวิลด์,no_data,0,False
+โค ลิมิเต็ด เซ็นทรัลเวิลด์,โค ลิมิเต็ด เซ็นทรัลเวิลด์,ok,100,True
 โกปี๊เฮี้ยะไถ่กี่ ณ วัน แบงค็อก,โกปี๊เฮี้ยะไถ่กี่ ณ วัน แบงค็อก,no_data,0,False
 Another Hound,Another Hound,ok,100,True
 Anri Bakery,Anri Bakery,ok,100,True
@@ -859,33 +856,33 @@ AOMMA IMO & the BOWL,AOMMA IMO & the BOWL,ok,100,True
 Akimitsu Tendon,Akimitsu Tendon,no_data,0,False
 ณ เพลินจิต,ณ เพลินจิต,ok,100,True
 Piscari,Piscari,ok,100,True
-PAUL Central Embassy,PAUL Central Embassy,ok,100,True
+PAUL Central Embassy,PAUL Central Embassy,no_data,0,False
 QQ Dessert Central World,QQ Dessert Central World,no_data,0,False
 Radi Ploenchit,Radi Ploenchit,no_data,0,False
 Central World Square Street Food,Central World Square Street Food,no_data,0,False
-CHAGEE One Bangkok,CHAGEE One Bangkok,ok,100,True
+CHAGEE One Bangkok,CHAGEE One Bangkok,ok,82,True
 Cafe Chilli,Cafe Chilli,ok,100,True
 BARDO,BARDO,ok,100,True
 Blue Coffee UC At One Bangkok,Blue Coffee UC At One Bangkok,no_data,0,False
 Beer Republic,Beer Republic,ok,100,True
 วัวนู้ด ก๋วยเตี๋ยวเนื้อพรีเมี่ยม,วัวนู้ด ก๋วยเตี๋ยวเนื้อพรีเมี่ยม,no_data,0,False
 Hasul One Bangkok,Hasul One Bangkok,ok,100,True
-Hey Gusto Central World,Hey Gusto Central World,all_zero,0,False
+Hey Gusto Central World,Hey Gusto Central World,ok,100,True
 "Grazia Gelato, Coffee & More","Grazia Gelato, Coffee & More",ok,100,True
 Tempered One Bangkok,Tempered One Bangkok,no_data,0,False
 The Gastro District,The Gastro District,ok,100,True
 The House Brasserie,The House Brasserie,ok,100,True
 Ginger All-Day Dining,Ginger All-Day Dining,no_data,0,False
 GIN SARA ONE BANGKOK,GIN SARA ONE BANGKOK,no_data,0,False
-Fuku Craft,Fuku Craft,ok,100,True
+Fuku Craft,Fuku Craft,no_data,0,False
 Food Street,Food Street,ok,100,True
-Jǐng,Jǐng,no_data,0,False
-ลิ้มเหล่าโหงว One Bangkok,ลิ้มเหล่าโหงว One Bangkok,no_data,0,False
+Jǐng,Jǐng,ok,100,True
+ลิ้มเหล่าโหงว One Bangkok,ลิ้มเหล่าโหงว One Bangkok,ok,100,True
 Hyde & Seek,Hyde & Seek,ok,100,True
 Hou Yuu,Hou Yuu,ok,100,True
 ข้าวขาหมูจุฬา,ข้าวขาหมูจุฬา,no_data,0,False
 ข้าวต้มกุ๊ยโกดังข้าว Kodungkhao Rice Porridge,ข้าวต้มกุ๊ยโกดังข้าว Kodungkhao Rice Porridge,no_data,0,False
-The Coffee House by DoiTung,The Coffee House by DoiTung,ok,100,True
+The Coffee House by DoiTung,The Coffee House by DoiTung,no_data,0,False
 Lakorn,Lakorn,ok,100,True
 Kisu Izakaya Phloen Chit,Kisu Izakaya Phloen Chit,no_data,0,False
 Kobe Steakhouse Since 1978 Centralworld 6th fl.,Kobe Steakhouse Since 1978 Centralworld 6th fl.,no_data,0,False
@@ -903,11 +900,11 @@ Luscious Creamery One Bangkok,Luscious Creamery One Bangkok,no_data,0,False
 LT FISH Restaurant CentralWorld,LT FISH Restaurant CentralWorld,no_data,0,False
 LukKaiThong One Bangkok,LukKaiThong One Bangkok,no_data,0,False
 Little Mermaid One Bangkok,Little Mermaid One Bangkok,no_data,0,False
-Spaghetti Factory Central World,Spaghetti Factory Central World,no_data,0,False
-solscaper,solscaper,all_zero,0,False
+Spaghetti Factory Central World,Spaghetti Factory Central World,ok,100,True
+solscaper,solscaper,ok,100,True
 F.I.X. COFFEE One Bangkok,F.I.X. COFFEE One Bangkok,no_data,0,False
 Flavors,Flavors,ok,100,True
-Flour n Flutter,Flour n Flutter,ok,74,True
+Flour n Flutter,Flour n Flutter,ok,100,True
 สโมสร,สโมสร,ok,100,True
 หงเปา,หงเปา,ok,100,True
 Cyu Sushi and Handroll,Cyu Sushi and Handroll,no_data,0,False
@@ -940,21 +937,21 @@ Nan Bei,Nan Bei,ok,100,True
 Moo Yoo,Moo Yoo,ok,100,True
 ปังชา Pang Cha One Bangkok,ปังชา Pang Cha One Bangkok,no_data,0,False
 ปาสติเชเรีย โควา,ปาสติเชเรีย โควา,no_data,0,False
-ซันโตวกะ,ซันโตวกะ,all_zero,0,False
+ซันโตวกะ,ซันโตวกะ,ok,100,True
 คีรี ไทยที,คีรี ไทยที,no_data,0,False
 Shinobu ramen,Shinobu ramen,no_data,0,False
 Shi-tori Cafe,Shi-tori Cafe,no_data,0,False
 Shabu Baru Mini centralwOrld,Shabu Baru Mini centralwOrld,no_data,0,False
 Shabu Baru ชั้น 3,Shabu Baru ชั้น 3,no_data,0,False
-Shake Shack One Bangkok,Shake Shack One Bangkok,ok,85,True
+Shake Shack One Bangkok,Shake Shack One Bangkok,ok,100,True
 SEKI GRANDE,SEKI GRANDE,no_data,0,False
-La Tavola,La Tavola,ok,80,True
+La Tavola,La Tavola,ok,100,True
 Lawry's The Prime Rib,Lawry's The Prime Rib,ok,100,True
 MATCHA U,MATCHA U,ok,100,True
 Paris Mikki x WWA,Paris Mikki x WWA,no_data,0,False
 PASTA AMA Centralworld,PASTA AMA Centralworld,no_data,0,False
 OhJuice One Bangkok,OhJuice One Bangkok,no_data,0,False
-Ohkajhu One Bangkok,Ohkajhu One Bangkok,all_zero,0,False
+Ohkajhu One Bangkok,Ohkajhu One Bangkok,ok,100,True
 Okonomiyaki Ponpocotei One Bangkok,Okonomiyaki Ponpocotei One Bangkok,no_data,0,False
 ทองสมิทธ์ เซ็นทรัลเวิลด์ ชั้น 3,ทองสมิทธ์ เซ็นทรัลเวิลด์ ชั้น 3,no_data,0,False
 Sarnies One Bangkok,Sarnies One Bangkok,ok,100,True
@@ -964,7 +961,7 @@ Romsai All-day International Buffet Restaurant,Romsai All-day International Buff
 ซิซซ์เล่อร์ เซ็นทรัลเวิลด์,ซิซซ์เล่อร์ เซ็นทรัลเวิลด์,no_data,0,False
 บิอันก้า,บิอันก้า,ok,100,True
 บุดดี้เบลลี่,บุดดี้เบลลี่,no_data,0,False
-Chocolab,Chocolab,ok,100,True
+Chocolab,Chocolab,no_data,0,False
 อิ่ม บิสโทร,อิ่ม บิสโทร,no_data,0,False
 อีทไทย ศูนย์อาหารไทย,อีทไทย ศูนย์อาหารไทย,no_data,0,False
 อากะ ยากินิคุ เซ็นทรัลเวิลด์,อากะ ยากินิคุ เซ็นทรัลเวิลด์,no_data,0,False
@@ -980,15 +977,15 @@ Wagokoro Tonkatsu Anzu Ginza Hanare,Wagokoro Tonkatsu Anzu Ginza Hanare,ok,100,T
 กระทะเหล็ก,กระทะเหล็ก,ok,100,True
 เดอะ ทัง,เดอะ ทัง,ok,100,True
 เกษรอัมรินทร์ ฟู้ดคอร์ส,เกษรอัมรินทร์ ฟู้ดคอร์ส,no_data,0,False
-Chateraise Central World,Chateraise Central World,no_data,0,False
+Chateraise Central World,Chateraise Central World,ok,100,True
 โบว์เค้ก วันแบงคอก,โบว์เค้ก วันแบงคอก,no_data,0,False
 Baan Suriyasai,Baan Suriyasai,ok,100,True
 Yolé One Bangkok,Yolé One Bangkok,no_data,0,False
 โอมุ,โอมุ,ok,100,True
 BAOBAO BANGKOK,BAOBAO BANGKOK,no_data,0,False
-แซ่บนิรันดร์,แซ่บนิรันดร์,all_zero,0,False
+แซ่บนิรันดร์,แซ่บนิรันดร์,ok,100,True
 เลนนอนส์,เลนนอนส์,no_data,0,False
-แคมส์ โรสต์,แคมส์ โรสต์,no_data,0,False
+แคมส์ โรสต์,แคมส์ โรสต์,ok,100,True
 ไบยุน,ไบยุน,ok,100,True
 แกงสด,แกงสด,ok,100,True
 กรูฟ แอท เซ็นทรัลเวิลด์,กรูฟ แอท เซ็นทรัลเวิลด์,no_data,0,False
@@ -998,7 +995,7 @@ Yonny 鱼你 Platinum Pop,Yonny 鱼你 Platinum Pop,no_data,0,False
 Yo-Chi centralwOrld,Yo-Chi centralwOrld,no_data,0,False
 Xiao Fuwang Pavillion,Xiao Fuwang Pavillion,no_data,0,False
 海味 Umi Gaysorn Village,海味 Umi Gaysorn Village,no_data,0,False
-Udon Tayuto,Udon Tayuto,ok,86,True
+Udon Tayuto,Udon Tayuto,ok,100,True
 แมนฮิน บาย เชฟแมน,แมนฮิน บาย เชฟแมน,no_data,0,False
 AKI Omakase,AKI Omakase,no_data,0,False
 แฟรนส์ สาทร,แฟรนส์ สาทร,no_data,0,False
@@ -1012,16 +1009,16 @@ Hummus Heads Bakery Cafe,Hummus Heads Bakery Cafe,no_data,0,False
 สุคิยะ,สุคิยะ,ok,100,True
 สไปร์ รูฟท็อป บาร์ แบงค็อก,สไปร์ รูฟท็อป บาร์ แบงค็อก,no_data,0,False
 Hasegawa Omakase,Hasegawa Omakase,no_data,0,False
-KUMOLAB Cheese Central World,KUMOLAB Cheese Central World,ok,100,True
+KUMOLAB Cheese Central World,KUMOLAB Cheese Central World,no_data,0,False
 La Casa Nostra,La Casa Nostra,ok,100,True
 Lahori Bites By JMQ Foods,Lahori Bites By JMQ Foods,no_data,0,False
 ลี คาเฟ่ อีสท์-เวสต์ คูซีน,ลี คาเฟ่ อีสท์-เวสต์ คูซีน,no_data,0,False
 สมศักดิ์ปูอบ,สมศักดิ์ปูอบ,ok,100,True
 คัตสึ มิโดริ ซูชิ เซ็นทรัลเวิลด์,คัตสึ มิโดริ ซูชิ เซ็นทรัลเวิลด์,no_data,0,False
 จินติ่งซวน,จินติ่งซวน,ok,100,True
-จึงอังลัก,จึงอังลัก,ok,100,True
+จึงอังลัก,จึงอังลัก,no_data,0,False
 ThongSmith ทองสมิทธ์ Central Park,ThongSmith ทองสมิทธ์ Central Park,no_data,0,False
-TOKYO HIGHBALL ROBATA TO KAMAMESHI,TOKYO HIGHBALL ROBATA TO KAMAMESHI,ok,100,True
+TOKYO HIGHBALL ROBATA TO KAMAMESHI,TOKYO HIGHBALL ROBATA TO KAMAMESHI,no_data,0,False
 The Baker Bakery Central World,The Baker Bakery Central World,no_data,0,False
 Tops Eatery Central World,Tops Eatery Central World,ok,100,True
 Tsujihan,Tsujihan,ok,100,True
@@ -1030,7 +1027,7 @@ The Dessert by Kaithong Original,The Dessert by Kaithong Original,no_data,0,Fals
 kasnäsbkk,kasnäsbkk,no_data,0,False
 Katsu Midori Sushi Central Dusit Park,Katsu Midori Sushi Central Dusit Park,no_data,0,False
 Kayaki Embassy,Kayaki Embassy,ok,100,True
-KOUBAI Ginza Shabu Shabu,KOUBAI Ginza Shabu Shabu,ok,98,True
+KOUBAI Ginza Shabu Shabu,KOUBAI Ginza Shabu Shabu,ok,100,True
 Kiki matcha,Kiki matcha,ok,100,True
 La Meow หม่าล่า DIY Centralworld ชั้น 7 辣喵湘菜,La Meow หม่าล่า DIY Centralworld ชั้น 7 辣喵湘菜,no_data,0,False
 Kanom Nom Cha,Kanom Nom Cha,no_data,0,False
@@ -1039,17 +1036,17 @@ MIMOSA Cocktail Bar & Dispensary,MIMOSA Cocktail Bar & Dispensary,no_data,0,Fals
 ร้านลาบ ท่าเรือประตูน้ำ,ร้านลาบ ท่าเรือประตูน้ำ,no_data,0,False
 ร้านอาหารบ้านหญิง ชั้น 3,ร้านอาหารบ้านหญิง ชั้น 3,no_data,0,False
 LONGJING,LONGJING,ok,100,True
-MAGURO Kappou Central Park Bangkok,MAGURO Kappou Central Park Bangkok,all_zero,0,False
+MAGURO Kappou Central Park Bangkok,MAGURO Kappou Central Park Bangkok,ok,100,True
 Maison Roru Dusit Central Park,Maison Roru Dusit Central Park,no_data,0,False
 Mak’s Noodle,Mak’s Noodle,no_data,0,False
 MATCHA EKI AT CENTRAL PARK,MATCHA EKI AT CENTRAL PARK,no_data,0,False
-Mensho Tonkotsu,Mensho Tonkotsu,all_zero,0,False
+Mensho Tonkotsu,Mensho Tonkotsu,no_data,0,False
 Pavilion,Pavilion,ok,100,True
 Pura Brasa Thailand,Pura Brasa Thailand,no_data,0,False
 RATSSTUBE GERMAN RESTAURANT,RATSSTUBE GERMAN RESTAURANT,no_data,0,False
 RAWMAT Coffee | One Bangkok,RAWMAT Coffee | One Bangkok,no_data,0,False
 pot master,pot master,ok,100,True
-Prime Burger Central Park,Prime Burger Central Park,no_data,0,False
+Prime Burger Central Park,Prime Burger Central Park,ok,100,True
 ซูรุอูด้ง เซ็นทรัลเวิลด์,ซูรุอูด้ง เซ็นทรัลเวิลด์,no_data,0,False
 Riedel Restaurant & Wine Cellar,Riedel Restaurant & Wine Cellar,no_data,0,False
 Song Fa Bak Kut Teh Central Embassy,Song Fa Bak Kut Teh Central Embassy,no_data,0,False
@@ -1060,8 +1057,8 @@ Lee Cafe,Lee Cafe,ok,100,True
 LertLaow,LertLaow,no_data,0,False
 Level 50,Level 50,ok,100,True
 Lisa cafe and Bistro,Lisa cafe and Bistro,no_data,0,False
-ทิมฮอร์ตันส์,ทิมฮอร์ตันส์,no_data,0,False
-ภัตตาคารจันทร์เพ็ญ พระราม 4,ภัตตาคารจันทร์เพ็ญ พระราม 4,ok,100,True
+ทิมฮอร์ตันส์,ทิมฮอร์ตันส์,ok,100,True
+ภัตตาคารจันทร์เพ็ญ พระราม 4,ภัตตาคารจันทร์เพ็ญ พระราม 4,no_data,0,False
 ม็อกซี่ บาร์ แอนด์ เรสเตอรอง,ม็อกซี่ บาร์ แอนด์ เรสเตอรอง,no_data,0,False
 Paname French Cafe-Brasserie,Paname French Cafe-Brasserie,no_data,0,False
 Parkside Market,Parkside Market,ok,100,True
@@ -1079,12 +1076,12 @@ E-KA Dusit Central Park,E-KA Dusit Central Park,no_data,0,False
 El Gaucho Erawan,El Gaucho Erawan,no_data,0,False
 ES/PE/RO,ES/PE/RO,no_data,0,False
 Feel Restaurant,Feel Restaurant,ok,100,True
-ห้องอาหารมาลัย,ห้องอาหารมาลัย,all_zero,0,False
-อันเกิม-อันก๋า สาทร,อันเกิม-อันก๋า สาทร,all_zero,0,False
+ห้องอาหารมาลัย,ห้องอาหารมาลัย,ok,100,True
+อันเกิม-อันก๋า สาทร,อันเกิม-อันก๋า สาทร,ok,100,True
 Dragon restaurant,Dragon restaurant,ok,100,True
-Dusit Gourmet Central Park,Dusit Gourmet Central Park,all_zero,0,False
+Dusit Gourmet Central Park,Dusit Gourmet Central Park,ok,100,True
 Rintaro Central park,Rintaro Central park,no_data,0,False
-Salvia,Salvia,ok,100,True
+Salvia,Salvia,ok,98,True
 Provence,Provence,ok,100,True
 EASY! buddy Central Park,EASY! buddy Central Park,no_data,0,False
 กินซ่า ซูชิ อิชิ,กินซ่า ซูชิ อิชิ,no_data,0,False
@@ -1098,12 +1095,12 @@ Blue Bottle Coffee Dusit Central Park,Blue Bottle Coffee Dusit Central Park,no_d
 % Arabica Bangkok Dusit Central Park,% Arabica Bangkok Dusit Central Park,no_data,0,False
 AYAR House Bar & Restaurant,AYAR House Bar & Restaurant,no_data,0,False
 Cannubi by Umberto Bombana,Cannubi by Umberto Bombana,ok,100,True
-Chisana Nami,Chisana Nami,ok,76,True
+Chisana Nami,Chisana Nami,ok,29,True
 Citylight coffee,Citylight coffee,no_data,0,False
 C.P.S. COFFEE Central World,C.P.S. COFFEE Central World,no_data,0,False
 ฮาร์ด ร็อก คาเฟ่,ฮาร์ด ร็อก คาเฟ่,ok,100,True
 ฮิคินิคุ โตะ โคเมะ,ฮิคินิคุ โตะ โคเมะ,no_data,0,False
-เจลาเต้,เจลาเต้,ok,100,True
+เจลาเต้,เจลาเต้,ok,93,True
 เดอะ คอฟฟี่ อคาเดมิคส์ ประเทศไทย เซ็นทรัลเวิลด์,เดอะ คอฟฟี่ อคาเดมิคส์ ประเทศไทย เซ็นทรัลเวิลด์,no_data,0,False
 CHa & CO,CHa & CO,no_data,0,False
 CHAGEE Central Park,CHAGEE Central Park,ok,100,True
@@ -1121,7 +1118,7 @@ Yolé Central Park Bangkok,Yolé Central Park Bangkok,no_data,0,False
 Cath Kidston Tea Room,Cath Kidston Tea Room,no_data,0,False
 Charita Cafe',Charita Cafe',no_data,0,False
 เกาเหลาเลือดหมูสวนลุมประตู 8,เกาเหลาเลือดหมูสวนลุมประตู 8,no_data,0,False
-เกี๊ยวจีน sun moon,เกี๊ยวจีน sun moon,ok,100,True
+เกี๊ยวจีน sun moon,เกี๊ยวจีน sun moon,no_data,0,False
 CTM Central Park Bangkok,CTM Central Park Bangkok,no_data,0,False
 Cafe Noina by hematoa,Cafe Noina by hematoa,no_data,0,False
 Café Jardin,Café Jardin,ok,100,True
@@ -1130,7 +1127,7 @@ CASA LAPIN x Siri Sathorn,CASA LAPIN x Siri Sathorn,no_data,0,False
 Coffee,Coffee,ok,100,True
 Coffee Bean by Dao ชั้น 2 ร้านอาหาร,Coffee Bean by Dao ชั้น 2 ร้านอาหาร,no_data,0,False
 เอมีเลีย ริสเทอรันเท อิตาเลียโน่,เอมีเลีย ริสเทอรันเท อิตาเลียโน่,no_data,0,False
-เอราวัณ ที รูม,เอราวัณ ที รูม,ok,100,True
+เอราวัณ ที รูม,เอราวัณ ที รูม,no_data,0,False
 AYLA Coffee & More,AYLA Coffee & More,no_data,0,False
 Baannok Bangkok City Edition | บ้านนอกเข้ากรุง,Baannok Bangkok City Edition | บ้านนอกเข้ากรุง,no_data,0,False
 Baan Sapaitai Gaysorn Amarin,Baan Sapaitai Gaysorn Amarin,no_data,0,False
@@ -1141,7 +1138,7 @@ BEANS Coffee Roaster Erawan,BEANS Coffee Roaster Erawan,no_data,0,False
 Be Bake Pastry & Bakery,Be Bake Pastry & Bakery,no_data,0,False
 Belgo,Belgo,ok,100,True
 BOTTOMLESS | Central Park Bangkok,BOTTOMLESS | Central Park Bangkok,no_data,0,False
-BOTTOMLESS | Central World,BOTTOMLESS | Central World,no_data,0,False
+BOTTOMLESS | Central World,BOTTOMLESS | Central World,ok,100,True
 Bowcake โบว์เค้ก เซ็นทรัลเวิลด์,Bowcake โบว์เค้ก เซ็นทรัลเวิลด์,no_data,0,False
 BOYY & SON CAFÉ,BOYY & SON CAFÉ,no_data,0,False
 Brewave Gaysorn Amarin,Brewave Gaysorn Amarin,ok,100,True
@@ -1152,12 +1149,12 @@ View Rooftop Bangkok,View Rooftop Bangkok,ok,100,True
 ก๋วยจั๊บสะพานคู่,ก๋วยจั๊บสะพานคู่,no_data,0,False
 Tummour Big C Ratchadamri,Tummour Big C Ratchadamri,no_data,0,False
 Raynue,Raynue,ok,100,True
-Rocket Coffeebar,Rocket Coffeebar,ok,55,True
+Rocket Coffeebar,Rocket Coffeebar,ok,100,True
 SaladStop! Central Park Bangkok,SaladStop! Central Park Bangkok,no_data,0,False
-Sato San Rooftop Bar,Sato San Rooftop Bar,ok,93,True
+Sato San Rooftop Bar,Sato San Rooftop Bar,ok,100,True
 Cheongdam Garden Korean BBQ Thailand,Cheongdam Garden Korean BBQ Thailand,no_data,0,False
-Chillerz,Chillerz,no_data,0,False
-Fireplace Grill and Bar,Fireplace Grill and Bar,ok,100,True
+Chillerz,Chillerz,ok,100,True
+Fireplace Grill and Bar,Fireplace Grill and Bar,no_data,0,False
 First Class Lounge,First Class Lounge,ok,100,True
 Espresso,Espresso,ok,100,True
 Fatboy Izakaya Amarin,Fatboy Izakaya Amarin,ok,100,True
@@ -1168,10 +1165,10 @@ FOWLMOUTH theCOMMONS Saladaeng,FOWLMOUTH theCOMMONS Saladaeng,no_data,0,False
 Oakberry Açaí,Oakberry Açaí,no_data,0,False
 นารา ไทย คูซีน เอราวัณ,นารา ไทย คูซีน เอราวัณ,no_data,0,False
 ปังชา Pang Cha Central World,ปังชา Pang Cha Central World,no_data,0,False
-Napha | Central Park,Napha | Central Park,ok,93,True
+Napha | Central Park,Napha | Central Park,ok,100,True
 NICO NICO,NICO NICO,ok,100,True
 Nippon-Tei President Tower Branch,Nippon-Tei President Tower Branch,no_data,0,False
-NOI Samrub Bar & Eatery,NOI Samrub Bar & Eatery,no_data,0,False
+NOI Samrub Bar & Eatery,NOI Samrub Bar & Eatery,ok,100,True
 Noodle Bar By Malai Restaurant,Noodle Bar By Malai Restaurant,no_data,0,False
 Pancake Cafe,Pancake Cafe,ok,100,True
 ดาร์ก เอชแอนด์เอ็ม โฮม เซ็นทรัลเวิลด์,ดาร์ก เอชแอนด์เอ็ม โฮม เซ็นทรัลเวิลด์,no_data,0,False
@@ -1186,7 +1183,7 @@ KIWAMI Tonkatsu Koseki Premium,KIWAMI Tonkatsu Koseki Premium,ok,100,True
 koji bakery house,koji bakery house,ok,100,True
 Shabu Baru Mini | Central Park,Shabu Baru Mini | Central Park,no_data,0,False
 Shabu Nashi,Shabu Nashi,ok,100,True
-คอปเปอร์ บียอนด์ บุฟเฟ่ต์ เกษรอมรินทร์,คอปเปอร์ บียอนด์ บุฟเฟ่ต์ เกษรอมรินทร์,no_data,0,False
+คอปเปอร์ บียอนด์ บุฟเฟ่ต์ เกษรอมรินทร์,คอปเปอร์ บียอนด์ บุฟเฟ่ต์ เกษรอมรินทร์,ok,100,True
 Slay Yuan Dusit Central Park,Slay Yuan Dusit Central Park,no_data,0,False
 Smile Bar,Smile Bar,ok,100,True
 smur café,smur café,no_data,0,False
@@ -1196,44 +1193,19 @@ Sunmoulin Central Park Bangkok,Sunmoulin Central Park Bangkok,no_data,0,False
 Sushi Saryu,Sushi Saryu,ok,100,True
 Size S Coffee & Bakery,Size S Coffee & Bakery,no_data,0,False
 PLANTIFUL,PLANTIFUL,ok,100,True
-Potato Corner Central World,Potato Corner Central World,ok,73,True
+Potato Corner Central World,Potato Corner Central World,ok,100,True
 Potato Corner Shakes & Fries,Potato Corner Shakes & Fries,no_data,0,False
 Resto Bbq Bkk Street Food,Resto Bbq Bkk Street Food,no_data,0,False
 Ricenow,Ricenow,no_data,0,False
-PEAK Chocolate Passionist,PEAK Chocolate Passionist,ok,100,True
+PEAK Chocolate Passionist,PEAK Chocolate Passionist,no_data,0,False
 P.S. I Love You by Pimara Macadamia Balls CentralWorld,P.S. I Love You by Pimara Macadamia Balls CentralWorld,no_data,0,False
 Purple Laurel,Purple Laurel,ok,100,True
 Ralph's Coffee centralwOrld,Ralph's Coffee centralwOrld,no_data,0,False
-Maderla,Maderla,no_data,0,False
-Man Ho Bistro,Man Ho Bistro,ok,96,True
+Maderla,Maderla,ok,100,True
+Man Ho Bistro,Man Ho Bistro,ok,100,True
 Mickey's Diner,Mickey's Diner,ok,100,True
 Milch,Milch,ok,100,True
 MAD BON,MAD BON,ok,100,True
-Isola by Signor Sassi,Isola by Signor Sassi,ok,100,True
-Khua Bua Thong ครัวบัวทอง อาหารตามสั่ง,Khua Bua Thong ครัวบัวทอง อาหารตามสั่ง,no_data,0,False
-Kiew Kai Ka I CentralwOrld,Kiew Kai Ka I CentralwOrld,no_data,0,False
-KIMI NOMU,KIMI NOMU,ok,100,True
-KIMI SUSHI BAR,KIMI SUSHI BAR,ok,100,True
-KAMU Specialty Central World 2nd fl.,KAMU Specialty Central World 2nd fl.,no_data,0,False
-KAO NOM  Floor 5,KAO NOM  Floor 5,no_data,0,False
-Katsukura Central Park Bangkok,Katsukura Central Park Bangkok,no_data,0,False
-Kozuri Hand Roll CentralwOrld,Kozuri Hand Roll CentralwOrld,ok,100,True
-KRAZ Sathorn,KRAZ Sathorn,ok,100,True
-"The Coffee Academics Thailand, Gaysorn Village","The Coffee Academics Thailand, Gaysorn Village",no_data,0,False
-THE CRAAB เดอะแคร๊ป,THE CRAAB เดอะแคร๊ป,all_zero,0,False
-ขาหมูบ่อนไก่ ร้านระเบียงทอง,ขาหมูบ่อนไก่ ร้านระเบียงทอง,no_data,0,False
-ข้าวซอยปริญญ์ KAO SOY PRIN Central Park Bangkok,ข้าวซอยปริญญ์ KAO SOY PRIN Central Park Bangkok,no_data,0,False
-The Rice Paddy,The Rice Paddy,ok,100,True
-TAI ER,TAI ER,ok,100,True
-Taproom Saladaeng,Taproom Saladaeng,no_data,0,False
-Teadaye CentralWorld Thailand,Teadaye CentralWorld Thailand,no_data,0,False
-Trajai Steak House Sathorn 1,Trajai Steak House Sathorn 1,no_data,0,False
-The Japanese Highball Bar 1923 Krung Thep,The Japanese Highball Bar 1923 Krung Thep,no_data,0,False
-The Mandarin Oriental Shop Gaysorn Village Shop,The Mandarin Oriental Shop Gaysorn Village Shop,no_data,0,False
-The NORM Bangkok,The NORM Bangkok,ok,100,True
-ก๋วยเตี๋ยวปีนรั้วพระราม 4,ก๋วยเตี๋ยวปีนรั้วพระราม 4,no_data,0,False
-TOKU DESSERT At Central World,TOKU DESSERT At Central World,no_data,0,False
-Tom Guesthouse & RESTAU CAFE,Tom Guesthouse & RESTAU CAFE,no_data,0,False
 Tom's Restaurant,Tom's Restaurant,no_data,0,False
 Tonkatsu HAJIME,Tonkatsu HAJIME,ok,100,True
 จัมโบ้ทงคัตซึ,จัมโบ้ทงคัตซึ,no_data,0,False
@@ -1245,9 +1217,9 @@ Krispy Kreme CentralwOrld,Krispy Kreme CentralwOrld,no_data,0,False
 วองส์ เพลส,วองส์ เพลส,no_data,0,False
 ศูนย์อาหารอาคาร ส.ธ.,ศูนย์อาหารอาคาร ส.ธ.,no_data,0,False
 สเต็กอาม่า,สเต็กอาม่า,ok,100,True
-IPPE KOPPE CentralwOrld,IPPE KOPPE CentralwOrld,no_data,0,False
-HANAM BBQ centralwOrld,HANAM BBQ centralwOrld,no_data,0,False
-HANGER Steak Bar,HANGER Steak Bar,ok,100,True
+IPPE KOPPE CentralwOrld,IPPE KOPPE CentralwOrld,ok,100,True
+HANAM BBQ centralwOrld,HANAM BBQ centralwOrld,ok,100,True
+HANGER Steak Bar,HANGER Steak Bar,no_data,0,False
 Haven Plus Cafe,Haven Plus Cafe,no_data,0,False
 Holiday Pastry The Dining Room,Holiday Pastry The Dining Room,no_data,0,False
 Hugo & Brew Sathorn Flagship,Hugo & Brew Sathorn Flagship,no_data,0,False
@@ -1283,15 +1255,15 @@ UTOPIA Bangkok Tarot&Wine,UTOPIA Bangkok Tarot&Wine,no_data,0,False
 Honoho Izakaya Groove Central World โฮโนโฮะ อิซากายะ,Honoho Izakaya Groove Central World โฮโนโฮะ อิซากายะ,no_data,0,False
 Grasstonomy | Clean Coffee Café,Grasstonomy | Clean Coffee Café,no_data,0,False
 Arva,Arva,ok,100,True
-Armenio's Modern Grandma,Armenio's Modern Grandma,ok,56,True
+Armenio's Modern Grandma,Armenio's Modern Grandma,ok,100,True
 Menya Itto,Menya Itto,ok,100,True
 Khao Jaan Prod,Khao Jaan Prod,ok,100,True
 KHAAN Thai Fine Dining Restaurant,KHAAN Thai Fine Dining Restaurant,no_data,0,False
 Keep in Touch CentralwOrld,Keep in Touch CentralwOrld,no_data,0,False
-Lady L Garden Bistro,Lady L Garden Bistro,all_zero,0,False
+Lady L Garden Bistro,Lady L Garden Bistro,ok,100,True
 สำรับสำหรับไทย,สำรับสำหรับไทย,ok,100,True
 Habesha Ethiopian Restaurant,Habesha Ethiopian Restaurant,no_data,0,False
-Griddle Panini & Smoothie Bar,Griddle Panini & Smoothie Bar,ok,100,True
+Griddle Panini & Smoothie Bar,Griddle Panini & Smoothie Bar,no_data,0,False
 Ma Maison by Nai Lert,Ma Maison by Nai Lert,no_data,0,False
 ร้านอาหารเจ ตาละลักส์ Talalaks,ร้านอาหารเจ ตาละลักส์ Talalaks,no_data,0,False
 moone rolls,moone rolls,no_data,0,False
@@ -1309,15 +1281,15 @@ Meet Mala Noodles 觅小面（Silom）,Meet Mala Noodles 觅小面（Silom）,no
 Food World,Food World,ok,100,True
 Locals Cafe,Locals Cafe,no_data,0,False
 Adelfee Coffee,Adelfee Coffee,no_data,0,False
-เฮยยิน,เฮยยิน,all_zero,0,False
+เฮยยิน,เฮยยิน,ok,100,True
 Blue Coffee UC At Central World,Blue Coffee UC At Central World,no_data,0,False
 CASA LAPIN x CentralwOrld,CASA LAPIN x CentralwOrld,no_data,0,False
-โกรก 1970,โกรก 1970,ok,100,True
+โกรก 1970,โกรก 1970,no_data,0,False
 Acqua Italian Dining Restaurant Bangkok,Acqua Italian Dining Restaurant Bangkok,ok,100,True
 แมนโฮ,แมนโฮ,ok,100,True
 Age.3 Bangkok,Age.3 Bangkok,no_data,0,False
 เบิร์นบุษบา เซ็นทรัลเวิร์ล,เบิร์นบุษบา เซ็นทรัลเวิร์ล,no_data,0,False
-ก๋วยเตี๋ยวเรือเมืองทอง C5,ก๋วยเตี๋ยวเรือเมืองทอง C5,no_data,0,False
+ก๋วยเตี๋ยวเรือเมืองทอง C5,ก๋วยเตี๋ยวเรือเมืองทอง C5,ok,100,True
 Secret Bar,Secret Bar,ok,100,True
 Sound Pop Coffee,Sound Pop Coffee,no_data,0,False
 The Sudo Social,The Sudo Social,no_data,0,False
@@ -1330,11 +1302,11 @@ Manhattan Bar,Manhattan Bar,ok,100,True
 Kin Donburi Cafe,Kin Donburi Cafe,no_data,0,False
 เหลียง ขาหมู ประตูน้ำ,เหลียง ขาหมู ประตูน้ำ,no_data,0,False
 Bangkok Baking Company/BBCO,Bangkok Baking Company/BBCO,no_data,0,False
-JW Café,JW Café,ok,68,True
+JW Café,JW Café,ok,100,True
 iODE,iODE,ok,100,True
 Brainwake Café,Brainwake Café,no_data,0,False
 CY Coffee Artisan & Roastery,CY Coffee Artisan & Roastery,no_data,0,False
-Ecole Ducasse Nai Lert Bangkok Café & Studio,Ecole Ducasse Nai Lert Bangkok Café & Studio,ok,100,True
+Ecole Ducasse Nai Lert Bangkok Café & Studio,Ecole Ducasse Nai Lert Bangkok Café & Studio,no_data,0,False
 En Hachi,En Hachi,ok,100,True
 Nami Teppanyaki Steakhouse,Nami Teppanyaki Steakhouse,ok,100,True
 Little Hut Thai Food and Waffle,Little Hut Thai Food and Waffle,no_data,0,False
@@ -1348,7 +1320,7 @@ PIVO • พิโว • Czech pub • craft beer,PIVO • พิโว • Cze
 Dr.Green Cafe Coffee Shop ร้านกาแฟดร.กรีน,Dr.Green Cafe Coffee Shop ร้านกาแฟดร.กรีน,no_data,0,False
 ฮานอย คอนเนอร์,ฮานอย คอนเนอร์,no_data,0,False
 อูโนมาส เซ็นทาราแกรนด์ฯ เซ็นทรัลเวิลด์,อูโนมาส เซ็นทาราแกรนด์ฯ เซ็นทรัลเวิลด์,no_data,0,False
-DET 5,DET 5,ok,87,True
+DET 5,DET 5,ok,100,True
 NAMA Japanese and Seafood Buffet,NAMA Japanese and Seafood Buffet,ok,100,True
 Pakistan Restaurant,Pakistan Restaurant,ok,100,True
 Pad Thai stall,Pad Thai stall,no_data,0,False
@@ -1356,13 +1328,13 @@ Pad Thai stall,Pad Thai stall,no_data,0,False
 SOURI Central World,SOURI Central World,ok,100,True
 ฉันท์แอนด์ยุพา คูซีน,ฉันท์แอนด์ยุพา คูซีน,no_data,0,False
 Seven Suns,Seven Suns,ok,100,True
-Ciccio Wine Cellar & Bistro Bangkok,Ciccio Wine Cellar & Bistro Bangkok,all_zero,0,False
+Ciccio Wine Cellar & Bistro Bangkok,Ciccio Wine Cellar & Bistro Bangkok,no_data,0,False
 ครัวอร่อย ราชดำริ,ครัวอร่อย ราชดำริ,no_data,0,False
-ครัวชิดลม,ครัวชิดลม,all_zero,0,False
+ครัวชิดลม,ครัวชิดลม,no_data,0,False
 ข้าวใหม่ปลามัน,ข้าวใหม่ปลามัน,ok,100,True
 The Blarney Stone Soi 4,The Blarney Stone Soi 4,no_data,0,False
-The Rolling Pinn Central World,The Rolling Pinn Central World,ok,100,True
-Tsu Japanese Restaurant,Tsu Japanese Restaurant,ok,92,True
+The Rolling Pinn Central World,The Rolling Pinn Central World,no_data,0,False
+Tsu Japanese Restaurant,Tsu Japanese Restaurant,ok,100,True
 ซานอตติ,ซานอตติ,ok,100,True
 "SUPER MATCHA, CENTRALWORLD","SUPER MATCHA, CENTRALWORLD",no_data,0,False
 COCO WALK AT CENTRAL WORLD,COCO WALK AT CENTRAL WORLD,no_data,0,False

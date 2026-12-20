@@ -1,0 +1,2 @@
+brands: 1345  status: {'ok': 766, 'no_data': 579}
+wrote brand_period_growth.csv, brand_trend_status.csv, brand_region.csv
